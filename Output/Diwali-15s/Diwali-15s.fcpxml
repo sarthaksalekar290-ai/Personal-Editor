@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.8">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080x1920p30" frameDuration="1/30s" width="1080" height="1920" colorSpace="1-1-1 (Rec. 709)" />
+    <format id="r7" name="FFVideoFormatRateUndefined" />
+    <asset id="r2" name="Picture.mp4" src="Output/Diwali-15s/Edit/Picture.mp4" duration="15s" start="0s" hasVideo="1" format="r1" />
+    <asset id="r3" name="Background.mov" src="Output/Diwali-15s/Edit/Background.mov" duration="15s" start="0s" hasVideo="1" format="r1" />
+    <asset id="r4" name="Foreground.mov" src="Output/Diwali-15s/Edit/Foreground.mov" duration="15s" start="0s" hasVideo="1" format="r1" />
+    <asset id="r5" name="Voice.wav" src="Output/Diwali-15s/Edit/Voice.wav" duration="15s" start="0s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000" format="r7" />
+    <asset id="r6" name="Accents.wav" src="Output/Diwali-15s/Edit/Accents.wav" duration="15s" start="0s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000" format="r7" />
+  </resources>
+  <library>
+    <event name="Personal Editor">
+      <project name="Diwali • 15s • Perspective">
+        <sequence format="r1" duration="15s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="Opening question" ref="r2" offset="0/30s" duration="38/30s" start="0/30s" format="r1">
+              <asset-clip name="Background.mov" lane="1" offset="0/30s" duration="38/30s" start="0/30s" ref="r3" format="r1" />
+              <asset-clip name="Foreground.mov" lane="2" offset="0/30s" duration="38/30s" start="0/30s" ref="r4" format="r1" />
+              <asset-clip name="Voice.wav" lane="-1" offset="0/30s" duration="15s" start="0/30s" ref="r5" audioRole="dialogue" />
+              <asset-clip name="Accents.wav" lane="-2" offset="0/30s" duration="15s" start="0/30s" ref="r6" audioRole="effects" />
+              <marker start="0/30s" duration="1/30s" value="Opening question" />
+            </asset-clip>
+            <asset-clip name="Yeh toh aap sabko" ref="r2" offset="38/30s" duration="59/30s" start="38/30s" format="r1">
+              <asset-clip name="Foreground.mov" lane="2" offset="38/30s" duration="59/30s" start="38/30s" ref="r4" format="r1" />
+              <marker start="38/30s" duration="1/30s" value="Yeh toh aap sabko" />
+            </asset-clip>
+            <asset-clip name="14 saal" ref="r2" offset="97/30s" duration="83/30s" start="97/30s" format="r1">
+              <asset-clip name="Background.mov" lane="1" offset="97/30s" duration="83/30s" start="97/30s" ref="r3" format="r1" />
+              <asset-clip name="Foreground.mov" lane="2" offset="97/30s" duration="83/30s" start="97/30s" ref="r4" format="r1" />
+              <marker start="97/30s" duration="1/30s" value="14 saal" />
+            </asset-clip>
+            <asset-clip name="Ayodhya" ref="r2" offset="180/30s" duration="73/30s" start="180/30s" format="r1">
+              <asset-clip name="Background.mov" lane="1" offset="180/30s" duration="73/30s" start="180/30s" ref="r3" format="r1" />
+              <asset-clip name="Foreground.mov" lane="2" offset="180/30s" duration="73/30s" start="180/30s" ref="r4" format="r1" />
+              <marker start="180/30s" duration="1/30s" value="Ayodhya" />
+            </asset-clip>
+            <asset-clip name="Janta" ref="r2" offset="253/30s" duration="46/30s" start="253/30s" format="r1">
+              <asset-clip name="Foreground.mov" lane="2" offset="253/30s" duration="46/30s" start="253/30s" ref="r4" format="r1" />
+              <marker start="253/30s" duration="1/30s" value="Janta" />
+            </asset-clip>
+            <asset-clip name="Diya" ref="r2" offset="299/30s" duration="59/30s" start="299/30s" format="r1">
+              <asset-clip name="Foreground.mov" lane="2" offset="299/30s" duration="59/30s" start="299/30s" ref="r4" format="r1" />
+              <marker start="299/30s" duration="1/30s" value="Diya" />
+            </asset-clip>
+            <asset-clip name="Isiliye" ref="r2" offset="358/30s" duration="35/30s" start="358/30s" format="r1">
+              <asset-clip name="Foreground.mov" lane="2" offset="358/30s" duration="35/30s" start="358/30s" ref="r4" format="r1" />
+              <marker start="358/30s" duration="1/30s" value="Isiliye" />
+            </asset-clip>
+            <asset-clip name="Roshni" ref="r2" offset="393/30s" duration="57/30s" start="393/30s" format="r1">
+              <asset-clip name="Background.mov" lane="1" offset="393/30s" duration="57/30s" start="393/30s" ref="r3" format="r1" />
+              <asset-clip name="Foreground.mov" lane="2" offset="393/30s" duration="57/30s" start="393/30s" ref="r4" format="r1" />
+              <marker start="393/30s" duration="1/30s" value="Roshni" />
+            </asset-clip>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

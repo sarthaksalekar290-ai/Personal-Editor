@@ -1,0 +1,156 @@
+{
+  "fps": "30/1",
+  "duration_frames": 450,
+  "beats": [
+    {
+      "id": "second-00",
+      "start_frame": 0,
+      "end_frame": 30,
+      "cue_frame": 8,
+      "hit_frame": 8,
+      "spoken": "Diwali kyun manate…",
+      "direction": "Close-up se shuru. Diwali ka gold glow baalon ki outline ke peechhe rukega. Camera khulte hi sawaal ka doosra hissa neeche se aayega.",
+      "action": "Head matte + short pullback"
+    },
+    {
+      "id": "second-01",
+      "start_frame": 30,
+      "end_frame": 60,
+      "cue_frame": 38,
+      "hit_frame": 38,
+      "spoken": "…hain? Yeh toh aap sabko",
+      "direction": "Pehle sawaal ko poora padhne ka waqt. Phir close crop aur chhote white words ke beech ek handwritten accent.",
+      "action": "F38 pe cut"
+    },
+    {
+      "id": "second-02",
+      "start_frame": 60,
+      "end_frame": 90,
+      "cue_frame": 64,
+      "hit_frame": 64,
+      "spoken": "pata hoga ki…",
+      "direction": "Pata handwritten hai. Hoga aur ki usi line par rahenge, taaki ki akela mic par na aaye. “Ki” par agle beat ki taiyaari.",
+      "action": "Soft caption change"
+    },
+    {
+      "id": "second-03",
+      "start_frame": 90,
+      "end_frame": 120,
+      "cue_frame": 105,
+      "hit_frame": 105,
+      "spoken": "Ram ji jab",
+      "direction": "Nazar upar aate hi Ram ji background mein settle hoga. Hairline ke saath matte move karega aur jab face ke paas aayega.",
+      "action": "Back layer + tracked matte"
+    },
+    {
+      "id": "second-04",
+      "start_frame": 120,
+      "end_frame": 150,
+      "cue_frame": 132,
+      "hit_frame": 132,
+      "spoken": "14 saal ke vanvaas",
+      "direction": "Haath ke gesture par camera khulega. Bada 14 paas rahega aur saal ke aur vanvaas face ki taraf chhote hote jayenge.",
+      "action": "F132 pe soft tap"
+    },
+    {
+      "id": "second-05",
+      "start_frame": 150,
+      "end_frame": 180,
+      "cue_frame": 159,
+      "hit_frame": 159,
+      "spoken": "mein gaye the",
+      "direction": "Teenon lines ko ek hi perspective mein align karo. Neeche ke chhote words ke liye saaf baseline rakho. Last syllable tak hold.",
+      "action": "Stable hold"
+    },
+    {
+      "id": "second-06",
+      "start_frame": 180,
+      "end_frame": 210,
+      "cue_frame": 194,
+      "hit_frame": 194,
+      "spoken": "aur woh jo wapas",
+      "direction": "Close crop pe aur woh jo left mein. Wapas right mein upar rakha hai, taaki p ka neeche wala hissa hairline se saaf dikhe.",
+      "action": "F180 pe cut"
+    },
+    {
+      "id": "second-07",
+      "start_frame": 210,
+      "end_frame": 240,
+      "cue_frame": 223,
+      "hit_frame": 223,
+      "spoken": "Ayodhya laute",
+      "direction": "Ayodhya foreground mein sharp ho. Camera peeche jaaye aur laute neeche settle ho. Agla shot shuru hone se pehle naam padhne do.",
+      "action": "F223 pe soft tap"
+    },
+    {
+      "id": "second-08",
+      "start_frame": 240,
+      "end_frame": 270,
+      "cue_frame": 258,
+      "hit_frame": 258,
+      "spoken": "toh wahaan…",
+      "direction": "Naam ko hold karke F253 par clean cut. Phir ek chhota mixed-font caption, bina kisi box ke.",
+      "action": "Close crop"
+    },
+    {
+      "id": "second-09",
+      "start_frame": 270,
+      "end_frame": 300,
+      "cue_frame": 279,
+      "hit_frame": 279,
+      "spoken": "…ki janta ne",
+      "direction": "Haath ki direction ko follow karo. Ek handwritten word ko speech ke saath lao. Line khatam hote hi ghaat ka vista khulega.",
+      "action": "F299 pe match cut"
+    },
+    {
+      "id": "second-10",
+      "start_frame": 300,
+      "end_frame": 330,
+      "cue_frame": 323,
+      "hit_frame": 323,
+      "spoken": "unka swagat diya…",
+      "direction": "Mandir aur chhaton ki silhouette ke neeche ghaat par roshni phailti hai. Camera paani ke paas aata hai. Diya bolte hi saamne ki baati jalti hai.",
+      "action": "F323 pe chime + ignition"
+    },
+    {
+      "id": "second-11",
+      "start_frame": 330,
+      "end_frame": 360,
+      "cue_frame": 339,
+      "hit_frame": 339,
+      "spoken": "…jala ke kiya tha.",
+      "direction": "Mitti ke diye ke paas camera dheere rukta hai. Lau ke saath paani par reflection hilta hai. Neeche short mixed caption aur F358 par presenter.",
+      "action": "Layered movement"
+    },
+    {
+      "id": "second-12",
+      "start_frame": 360,
+      "end_frame": 390,
+      "cue_frame": 374,
+      "hit_frame": 374,
+      "spoken": "Isiliye Diwali ko",
+      "direction": "Halka warm spill settle ho. “Isiliye” aur “ko” simple type mein, “Diwali” readable cursive mein. Mic aur aankhen clear.",
+      "action": "Natural voice"
+    },
+    {
+      "id": "second-13",
+      "start_frame": 390,
+      "end_frame": 420,
+      "cue_frame": 405,
+      "hit_frame": 405,
+      "spoken": "roshni ka…",
+      "direction": "Diye ke rang ki roshni baalon ke peechhe dikhe. Camera peeche jaaye, word sharp rahe aur glow face par na pade.",
+      "action": "Head matte + pullback"
+    },
+    {
+      "id": "second-14",
+      "start_frame": 420,
+      "end_frame": 450,
+      "cue_frame": 423,
+      "hit_frame": 423,
+      "spoken": "…tyohar kaha jaata hai.",
+      "direction": "Tyohar ko face ki taraf depth do. Neeche poori line ko jagah do. Aakhri hai tak image aur awaaz dono hold karo.",
+      "action": "F423 pe soft accent"
+    }
+  ]
+}

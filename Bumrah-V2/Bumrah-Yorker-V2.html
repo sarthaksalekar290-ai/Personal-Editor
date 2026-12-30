@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jasprit Bumrah • Yorker • Personal Editor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09131c;color:#fffaf1;font-family:"Segoe UI",Arial,sans-serif;min-height:100vh;display:grid;place-content:center;padding:28px}main{max-width:940px;display:grid;grid-template-columns:minmax(265px,410px) minmax(255px,420px);align-items:center;gap:6vw}.brand{display:flex;gap:16px;align-items:center;font-size:11px;letter-spacing:2px;font-weight:800;color:#ffdb63}.brand svg{width:43px;height:43px}h1{font-size:clamp(40px,5vw,74px);line-height:1.02;letter-spacing:-.055em;margin:26px 0 24px}h1 i{font:700 .88em "Segoe Script",cursive;display:block;color:#ffdb63;margin-top:6px}p{line-height:1.5;color:#c1ced5;margin:14px 0;font-size:15px}b{color:white}small{font-size:13px;color:#9aaab2}aside{width:100%;max-width:min(46vh,415px);justify-self:center}canvas{width:100%;background:#112331;display:block;aspect-ratio:9/16;box-shadow:0 22px 56px #020c16;border-radius:5px}button,label.btn,a{color:inherit;display:inline-flex;align-items:center;justify-content:center;padding:13px 17px;font:600 14px "Segoe UI",sans-serif;line-height:1.2;border-radius:7px;border:1px solid #4b6071;background:#132536;cursor:pointer;text-decoration:none}button:hover:not(:disabled),label.btn:hover{border-color:#ffdb63}button:disabled{opacity:.45;cursor:default}.gold{background:#ffdb63;color:#14222e;border-color:#ffdb63}#controls,.row{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:20px 0}#controls{margin-bottom:0;flex-wrap:nowrap;justify-content:space-between}#scrub{flex:1;width:50%;min-width:35px;accent-color:#ffdb63;}output{font:13px Consolas,monospace}.chapters{margin-top:22px;border-top:1px solid #334859}.chapters button{display:flex;gap:19px;justify-content:start;padding:12px 0;width:100%;border:0;border-bottom:1px solid #334859;background:transparent;border-radius:0;text-align:left}.chapters span{font:14px Consolas,monospace;color:#ffdb63}progress{width:100%;accent-color:#ffdb63}#msg{min-height:38px;font-size:14px;overflow-wrap:anywhere}[hidden]{display:none!important}@media(max-width:680px){body{padding:24px 18px 40px}main{grid-template-columns:1fr}aside{max-width:320px}h1{margin:15px 0}h1 i{display:inline}.chapters{display:grid;grid-template-columns:1fr 1fr}p{font-size:14px}.chapters button{font-size:13px;gap:7px}}
+</style>
+<main><section>
+<div class="brand"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="21"/><path d="M12 7Q33 12 36 41M8 10Q29 15 32 43" stroke-dasharray="3 3"/><path d="M10 8Q31 14 34 42"/></svg>PERSONAL EDITOR &nbsp; / &nbsp; 02</div>
+<h1>Bumrah ki <i>Yorker</i></h1>
+<small>1080 × 1920　 /　 29.97 fps　 /　 00:59.73</small>
+<p>Library se <b>How-Bumrah-Became-a-Bowler.mp4</b> ya uska <b>No-Music</b> version select karo. Naye graphics preview aur export dono mein aayenge.</p>
+<div class="row"><label class="btn gold" id="picker" for="pick">MP4 select karo</label><input id="pick" hidden type="file" accept="video/mp4,.mp4"><button disabled id="save">Export MP4</button><a class="gold" id="dl" hidden>Save MP4</a></div>
+<progress id="bar" hidden value="0" max="1790"></progress>
+<p id="msg" role="status">Chrome ya Edge mein file locally process hogi. Original sound aur SFX same rahenge.</p>
+<div class="chapters">
+<button disabled data-jump="0.95"><span>00:01</span>Speed record</button>
+<button disabled data-jump="5.02"><span>00:05</span>Do awaazein</button>
+<button disabled data-jump="17.14"><span>00:17</span>Ek T-shirt</button>
+<button disabled data-jump="35.30"><span>00:35</span>Deewar aur floor</button>
+<button disabled data-jump="43.57"><span>00:43</span>Yorker</button>
+<button disabled data-jump="49.42"><span>00:49</span>Match figures</button>
+</div></section><aside><canvas id="film" width="1080" height="1920"></canvas><div id="controls"><button id="play" disabled>Play</button><input id="scrub" type="range" min="0" max="59.726" step=".001" value="0" disabled><output id="clock">00:00.0</output></div></aside>
+</main><video id="v" hidden preload="auto" playsinline></video>
+<script>
+"use strict";
+
+function mp4kit(){
+const A=Uint8Array, u=(a,i)=>a[i]*16777216+a[i+1]*65536+a[i+2]*256+a[i+3],be=n=>new A([n>>>24,n>>>16,n>>>8,n]),asc=s=>new A([...s].map(x=>x.charCodeAt(0)));
+function join(...a){let b=new A(a.reduce((n,x)=>n+x.length,0)),p=0;for(let x of a){b.set(x,p);p+=x.length}return b}
+function box(n,...s){return join(be(8+s.reduce((p,a)=>p+a.length,0)),asc(n),...s)}
+function list(a,i=8){let out=[];while(i+8<=a.length){let n=u(a,i)||a.length-i;if(n===1)n=u(a,i+8)*4294967296+u(a,i+12);if(n<8||n>a.length-i)throw Error("Unexpected MP4 structure.");out.push(a.subarray(i,i+n));i+=n}return out}
+const type=a=>String.fromCharCode(...a.subarray(4,8)),get=(a,n)=>list(a).find(x=>type(x)==n),parts=(a,rep)=>box(type(a),...list(a).map(x=>Object.hasOwn(rep,type(x))?rep[type(x)]:x).filter(Boolean));
+const stbl=t=>get(get(get(t,"mdia"),"minf"),"stbl"),h=t=>String.fromCharCode(...get(get(t,"mdia"),"hdlr").subarray(16,20));
+function offsets(tbl){
+ let a=get(tbl,"stco")||get(tbl,"co64"),step=type(a)==="stco"?4:8;
+ return Array.from({length:u(a,12)},(_,i)=>{let p=16+i*step;return step===8?u(a,p)*4294967296+u(a,p+4):u(a,p)});
+}
+function samples(tbl){
+ const sz=get(tbl,"stsz"),sc=get(tbl,"stsc"),chunks=offsets(tbl),n=u(sz,16),samples=[],spans=[];
+ let j=0, idx=0;
+ for(let [k,p] of chunks.entries()){
+   while(j+1<u(sc,12)&&u(sc,16+12*(j+1))<=k+1)j++;
+   let count=u(sc,20+12*j),start=p;
+   for(let z=0;z<count;z++){let len=u(sz,12)||u(sz,20+idx*4);samples.push([p,p+len]);p+=len;idx++}
+   spans.push([start,p]);
+ }
+ if(n!==samples.length)throw Error("Incomplete sample table.");
+ return {samples,spans}
+}
+function timing(tbl,n){
+ let tm=get(tbl,"stts"),ct=get(tbl,"ctts"),pts=[],clock=0;
+ for(let i=0;i<u(tm,12);i++){let delta=u(tm,20+i*8);for(let j=0;j<u(tm,16+i*8);j++){pts.push(clock);clock+=delta}}
+ if(ct){let k=0;for(let i=0;i<u(ct,12);i++){let off=u(ct,20+i*8);if(ct[8])off=off|0;for(let j=0;j<u(ct,16+i*8);j++)pts[k++]+=off}}
+ if(pts.length!==n)throw Error("Video timing table incomplete.");
+ const order=pts.map((_,i)=>i).sort((i,j)=>pts[i]-pts[j]),rank=[];order.forEach((i,k)=>rank[i]=k);return rank;
+}
+function read(data){
+ let top=list(data,0),moov=top.find(a=>type(a)==="moov"),tracks=list(moov).filter(a=>type(a)==="trak"),video=tracks.find(a=>h(a)==="vide"),audio=tracks.find(a=>h(a)==="soun");
+ if(!video||!audio)throw Error("Choose the edited MP4 with sound.");
+ let sv=stbl(video),sa=stbl(audio),entry=list(get(sv,"stsd"),16)[0],avcc=list(entry,86).find(x=>type(x)==="avcC");
+ if(!avcc)throw Error("Use the original H.264 MP4 from the Library.");
+ let {samples:frames}=samples(sv),{spans:audioChunks}=samples(sa),rank=timing(sv,frames.length);
+ let sync=get(sv,"stss"),keys=sync?new Set(Array.from({length:u(sync,12)},(_,i)=>u(sync,16+i*4)-1)):null;
+ let codec="avc1."+[...avcc.subarray(9,12)].map(n=>n.toString(16).padStart(2,"0")).join("");
+ return {moov,video,audio,sv,sa,entry,frames,audioChunks,rank,keys,decoder:{codec,description:avcc.slice(8)},data};
+}
+function finish(src,encoded,keys,conf){
+ const {moov,video,audio,sv,sa,entry,frames,audioChunks,data}=src,zero=be(0);
+ if(!conf||!encoded[0]||encoded.length!==frames.length||keys[0]!==1)throw Error("Output frames could not be verified.");
+ const ftyp=box("ftyp",asc("isom"),be(512),asc("isomiso2avc1mp41"));
+ let at=ftyp.length+8, offsetsA=[], offsetsV=[],chunks=[],a=0;
+ function audioChunk(){let [b,e]=audioChunks[a++];offsetsA.push(at);chunks.push(data.subarray(b,e));at+=e-b}
+ for(let i=0;i<encoded.length;i++){
+   while(a<audioChunks.length&&audioChunks[a][0]<frames[i][0])audioChunk();
+   let v=encoded[i];if(!v)throw Error("Missing encoded frame.");
+   offsetsV.push(at);chunks.push(v);at+=v.length
+ }
+ while(a<audioChunks.length)audioChunk();
+ const table=(n,arr)=>box(n,zero,be(arr.length),...arr.map(be));
+ const ae=parts(sa,{stco:table("stco",offsetsA),co64:table("stco",offsetsA)});
+ const ve=box("avc1",entry.slice(8,86),box("avcC",conf),...list(entry,86).filter(x=>["pasp","clap"].includes(type(x))));
+ const vt=box("stbl",box("stsd",zero,be(1),ve),get(sv,"stts"),table("stss",keys),box("stsc",zero,be(1),be(1),be(1),be(1)),box("stsz",zero,zero,be(encoded.length),...encoded.map(f=>be(f.length))),table("stco",offsetsV));
+ const track=(t,s,isVid)=>{let mdia=get(t,"mdia"),minf=get(mdia,"minf"),replacement={mdia:parts(mdia,{minf:parts(minf,{stbl:s})})};if(isVid)replacement.edts=null;return parts(t,replacement)};
+ const mv=box("moov",get(moov,"mvhd"),track(video,vt,true),track(audio,ae,false));
+ return [ftyp,be(at-ftyp.length),asc("mdat"),...chunks,mv];
+}
+return {read,finish,box,be,asc,join,list,type,get,timing,samples,stbl};
+}
+function draw(c,im,t){
+ const gold='#FFD843',ivory='#FFFCF6',night='#08172A',tau=Math.PI*2,clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>1-(1-clamp(x))**3;
+ c.save();c.drawImage(im,0,0,1080,1920);
+ function stroke(a,b,x,y,color,w){c.strokeStyle=color;c.lineWidth=w;c.beginPath();c.moveTo(a,b);c.lineTo(x,y);c.stroke()}
+ function type(str,font,x,y,w,color,where='left'){
+   c.font=font;c.fillStyle=color;c.textBaseline="alphabetic";c.textAlign=where;c.fillText(str,x,y,w)
+ }
+ function dot(x,y,r,col){c.beginPath();c.arc(x,y,r,0,tau);c.fillStyle=col;c.fill()}
+ function ping(at,x,y,rotation,scale=1){
+  let p=(t-at)/.46;if(p<0||p>1)return;c.save();c.translate(x,y);c.rotate(rotation);c.scale(scale,scale);c.lineCap="round";
+  for(let j=0;j<2;j++){
+    let q=clamp((p-j*.18)/.82);if(!q)continue;
+    c.globalAlpha=.95*(1-q)**1.6;c.strokeStyle=j?ivory:gold;c.lineWidth=6-3*q;c.beginPath();
+    c.arc(0,0,32+118*ease(q),Math.PI*1.13,Math.PI*1.87);c.stroke()
+  }
+  for(let i=0;i<9;i++){let angle=Math.PI*(1.11+i*.098),d=30+(77+(i*17)%55)*p,xx=Math.cos(angle)*d,yy=Math.sin(angle)*d+50*p*p;
+    c.globalAlpha=Math.sin(p*Math.PI)**.58;dot(xx,yy,(1-p)*(2.6+(i%3)),i%2?gold:ivory)}
+  c.restore()
+ }
+ if(t>=1.30&&t<3.995){
+  let p=ease((t-1.30)/.21),w=888,x=65,y=89;
+  c.save();c.globalAlpha=Math.min(ease((t-1.3)/.13),ease((3.995-t)/.12));
+  c.shadowColor='#0008';c.shadowBlur=20;c.shadowOffsetY=7;
+  let l=c.createLinearGradient(x,y,x+w,y+135);l.addColorStop(0,'#10273B');l.addColorStop(.52,night);l.addColorStop(1,'#0F233B');c.fillStyle=l;c.fillRect(x,y,w,194);c.shadowColor='transparent';c.fillStyle=gold;c.fillRect(x,y,8,194);
+  c.fillStyle='#233E55';c.fillRect(x+8,275,w-8,8);c.fillStyle=gold;c.fillRect(x+8,275,(w-8)*ease((t-1.31)/.62),8);
+  type('FASTEST BALL KA RECORD', '900 40px "Arial Black", sans-serif',102,151,592,gold);
+  type('Shoaib Akhtar','bold 68px "Segoe UI", sans-serif',99,234+16*(1-p),460,ivory);
+  stroke(580,174,580,239,'#486078',3);
+  type('161.3','900 68px "Arial Black", sans-serif',605,234+16*(1-p),201,gold);
+  type('km/h','bold 42px "Segoe UI", sans-serif',816,234,115,ivory);
+  for(let i=0;i<19;i++){let a=718+i*10;stroke(a,151,a+6,135-(i%3===0?8:0),i/19<ease((t-1.32)/.61)?gold:'#3D566C',5)}
+  c.restore()
+ }
+ ping(5.585,423,1192,0,.84);ping(6.865,472,1196,0);ping(7.35,882,1000,-Math.PI/2);
+ if(t>=6.85&&t<8.06){
+  for(let [start,x,y,n] of [[6.85,335,968,'1'],[7.35,788,733,'2']]){
+   if(t<start)continue;
+   c.save();let p=ease((t-start)/.17);c.globalAlpha=Math.min(p,clamp((8.06-t)/.12));c.translate(x,y+21*(1-p));c.scale(.8+.2*p,.8+.2*p);
+   c.shadowColor='#0007';c.shadowBlur=18;dot(0,0,51,night);c.shadowColor='transparent';c.lineWidth=5;c.strokeStyle=gold;c.beginPath();c.arc(0,0,48,-Math.PI/2,-Math.PI/2+p*tau);c.stroke();
+   type(n,'900 55px "Arial Black", sans-serif',0,20,74,ivory,'center');c.restore()
+  }
+ }
+ if(t>17.61&&t<19.69){
+  c.save();c.globalCompositeOperation='screen';
+  for(let i=0;i<46;i++){
+   let dt=t-17.61,xx=12+(i*311)%1033+Math.sin(dt*1.47+i*3)*12,yy=206+(i*139)%996-65*dt;
+   if(xx>200&&xx<870&&yy>407&&yy<1110)continue;
+   c.globalAlpha=(.4+.26*Math.sin(3.1*dt+i*4))*clamp(dt/.3)*clamp((19.69-t)/.25);
+   c.shadowColor='#F89E46';c.shadowBlur=12;dot(xx,yy,1.9+i%4,'#FFF1BC')
+  }c.restore()
+ }
+ ping(38.245,879,1196,-.67,1.12);ping(44.73,426,1191,-.26,.98);
+ if(t>=50.77&&t<54.22){
+  c.save();c.globalAlpha=clamp((54.22-t)/.1);
+  for(let [start,x] of [[50.77,86],[51.51,365],[52.85,649]]){
+   let p=ease((t-start)/.24);if(!p)continue;
+   stroke(x,887,x+231*p,887,gold,7);
+   if(p<1){c.save();c.shadowColor='#FFB400';c.shadowBlur=14;dot(x+231*p,887,7*(1-p)+3,ivory);c.restore()}
+  }
+  if(t>=53.03){
+   let p=ease((t-53.03)/.20);
+   c.globalAlpha*=p;
+   c.fillStyle='#08182A';c.fillRect(95,1410,798,128);
+   c.fillStyle=gold;c.fillRect(95,1410,7,128);
+   type('ECONOMY','bold 43px "Segoe UI", sans-serif',134,1488,254,ivory);
+   type('3.75','900 73px "Arial Black", sans-serif',435,1498+18*(1-p),194,gold);
+   type('runs / over','bold 39px "Segoe UI", sans-serif',652,1489,212,ivory)
+  }
+  c.restore()
+ }
+ c.restore()
+}
+const $=s=>document.getElementById(s), v=$("v"),choose=$("pick"),play=$("play"),save=$("save"),msg=$("msg"),dl=$("dl"),bar=$("bar"),seek=$("scrub"),canvas=$("film"),ctx=canvas.getContext("2d",{alpha:false});
+let input=null,selectedURL="",busy=false,valid=false,raf;
+const codecOK=typeof VideoDecoder!=="undefined"&&typeof VideoEncoder!=="undefined"&&typeof VideoFrame!=="undefined";
+function cover(){
+ let l=ctx.createLinearGradient(0,0,1080,1920);l.addColorStop(0,"#0c1926");l.addColorStop(.47,"#1d3447");l.addColorStop(1,"#07121f");ctx.fillStyle=l;ctx.fillRect(0,0,1080,1920);
+ ctx.lineWidth=2;ctx.strokeStyle="#fff1";for(let i=1;i<60;i++){ctx.beginPath();ctx.arc(905,778,i*33,0,7);ctx.stroke()}
+ ctx.fillStyle="#ffdb63";ctx.font='900 45px "Segoe UI", sans-serif';ctx.fillText("J A S P R I T",86,254);ctx.font='900 187px "Arial Black", sans-serif';ctx.fillStyle="#fffcf6";ctx.fillText("BUMRAH",77,453,927);
+ ctx.save();ctx.translate(690,1190);ctx.rotate(-.54);let g=ctx.createRadialGradient(-100,-140,22,0,0,346);g.addColorStop(0,"#ffa889");g.addColorStop(.22,"#db482f");g.addColorStop(.65,"#901d1c");g.addColorStop(1,"#270d17");ctx.beginPath();ctx.arc(0,0,346,0,7);ctx.fillStyle=g;ctx.fill();ctx.clip();ctx.strokeStyle="#FFECB3";
+ for(let d=-2;d<=2;d++){ctx.beginPath();ctx.lineWidth=d?6:10;ctx.setLineDash(d?[16,13]:[]);ctx.moveTo(-58+16*d,-360);ctx.bezierCurveTo(173+16*d,-203,169+16*d,230,-58+16*d,360);ctx.stroke()}ctx.restore();
+ ctx.strokeStyle="#ffdb63";ctx.lineWidth=5;ctx.setLineDash([8,22]);ctx.beginPath();ctx.moveTo(0,996);ctx.quadraticCurveTo(160,907,405,1025);ctx.stroke();ctx.setLineDash([]);
+ ctx.lineWidth=6;ctx.strokeStyle="#fffcf6";ctx.beginPath();ctx.moveTo(0,1547);ctx.lineTo(1080,1547);ctx.stroke();ctx.fillStyle="#ffdb63";ctx.font='bold 106px "Segoe Script", cursive';ctx.fillText("Yorker",86,1695)
+}
+cover();
+function controls(){
+ for(let e of [play,seek,...document.querySelectorAll("[data-jump]")])e.disabled=busy||!valid;
+ choose.disabled=busy;$("picker").hidden=busy;save.disabled=busy||!valid||!codecOK
+}
+function preview(){
+ if(!valid||busy||v.readyState<2)return;
+ let t=v.currentTime;draw(ctx,v,t);seek.value=t;$("clock").textContent="00:"+t.toFixed(1).padStart(4,"0");
+}
+function tick(){preview();if(!v.paused&&!busy)raf=requestAnimationFrame(tick)}
+v.onplay=()=>{play.textContent="Pause";cancelAnimationFrame(raf);tick()};
+v.onpause=()=>{play.textContent="Play";cancelAnimationFrame(raf);preview()};
+v.onseeked=preview;v.onloadeddata=preview;
+v.onloadedmetadata=()=>{
+ valid=v.videoWidth===1080&&v.videoHeight===1920&&Math.abs(v.duration-59.72633)<.135;
+ msg.textContent=valid?(codecOK?"Preview ready hai. Original audio track bina dobara encode kiye copy hoga.":"Preview ready hai. MP4 banane ke liye desktop Chrome ya Edge mein file kholo."):"Is edit ke liye Library ka 59.73-second vertical MP4 select karo.";
+ controls()
+};
+v.onerror=()=>{valid=false;controls();msg.textContent="MP4 read nahi hua. Saved vertical export select karo."};
+choose.onchange=()=>{
+ let f=choose.files[0];if(!f||busy)return;
+ if(!/How[- ]Bumrah[- ]Became[- ]a[- ]Bowler/i.test(f.name)&&![77931630,77959036].includes(f.size)){msg.textContent="Bumrah ka saved MP4 chahiye. Raw MOV ya koi aur Short select mat karo.";return}
+ v.pause();input=f;valid=false;controls();dl.hidden=true;
+ if(dl.hasAttribute("href")){URL.revokeObjectURL(dl.href);dl.removeAttribute("href")}
+ if(selectedURL)URL.revokeObjectURL(selectedURL);
+ selectedURL=URL.createObjectURL(f);v.src=selectedURL;v.load();
+};
+play.onclick=()=>{if(v.paused)v.play().catch(()=>{});else v.pause()};
+seek.oninput=()=>{v.pause();v.currentTime=Number(seek.value)};
+document.querySelectorAll("[data-jump]").forEach(el=>el.onclick=()=>{v.currentTime=Number(el.dataset.jump);v.play().catch(()=>{})});
+const stamp=i=>Math.round(i*1001000/30),delay=ms=>new Promise(r=>setTimeout(r,ms));
+async function exportCut(file){
+ const kit=mp4kit(),src=kit.read(new Uint8Array(await file.arrayBuffer())),n=src.frames.length;
+ if(n!==1790)throw Error("Expected the full 1,790-frame vertical cut.");
+ let opts={codec:"avc1.640028",width:1080,height:1920,framerate:30000/1001,bitrate:16000000,latencyMode:"realtime",avc:{format:"avc"}};
+ if(!(await VideoEncoder.isConfigSupported(opts)).supported)opts.codec="avc1.420028";
+ if(!(await VideoEncoder.isConfigSupported(opts)).supported)throw Error("H.264 export ke liye desktop Chrome ya Edge use karo.");
+ let bad=null,conf=null,keys=[],encoded=[],written=0,count=0;
+ function check(){if(bad)throw bad}
+ const enc=new VideoEncoder({error:e=>bad=e,output:(chunk,meta)=>{
+   if(chunk.timestamp!==stamp(written)){bad=Error("Video frame order changed during export.");return}
+   if(!conf&&meta.decoderConfig?.description)conf=new Uint8Array(meta.decoderConfig.description);
+   if(chunk.type==="key")keys.push(written+1);
+   let b=new Uint8Array(chunk.byteLength);chunk.copyTo(b);encoded.push(b);written++;
+   if(written%15===0){bar.value=written;msg.textContent="MP4 export ho raha hai… "+Math.floor(100*written/n)+"%"}
+ }});
+ const dec=new VideoDecoder({error:e=>bad=e,output:f=>{
+   let next;
+   try{
+     if(f.timestamp!==stamp(count))throw Error("Unexpected source timestamp.");
+     draw(ctx,f,stamp(count)/1000000);
+     next=new VideoFrame(canvas,{timestamp:stamp(count),duration:stamp(count+1)-stamp(count)});
+     enc.encode(next,{keyFrame:count%60===0});count++;
+   }catch(e){bad=e}finally{next?.close();f.close()}
+ }});
+ try{
+   enc.configure(opts);dec.configure(src.decoder);
+   for(let i=0;i<n;i++){
+     check();let limit=0;while(dec.decodeQueueSize>9||enc.encodeQueueSize>8||i-written>80){check();if(++limit>6000)throw Error('Codec timeout. Please reopen the file in desktop Chrome.');await delay(5)}
+     let [b,e]=src.frames[i],k=src.rank[i];
+     dec.decode(new EncodedVideoChunk({type:(!src.keys||src.keys.has(i))?"key":"delta",timestamp:stamp(k),duration:stamp(k+1)-stamp(k),data:src.data.subarray(b,e)}));
+     if(i%16===15)await delay(0);
+   }
+   await dec.flush();check();await enc.flush();check();
+   if(count!==n||written!==n)throw Error("Output incomplete. Please retry with a hardware-supported browser.");
+   let result=new Blob(kit.finish(src,encoded,keys,conf),{type:"video/mp4"});
+   return result
+ }finally{if(dec.state!=="closed")dec.close();if(enc.state!=="closed")enc.close()}
+}
+save.onclick=async()=>{
+ if(busy||!input||!valid)return;
+ v.pause();busy=true;controls();bar.hidden=false;bar.value=0;dl.hidden=true;msg.textContent="Video aur audio ki timing check ho rahi hai…";
+ try{
+  const result=await exportCut(input);
+  if(dl.hasAttribute("href"))URL.revokeObjectURL(dl.href);
+  dl.href=URL.createObjectURL(result);
+  dl.download=/No[- ]Music/i.test(input.name)||input.size===77931630?"Bumrah-Yorker-V2-No-Music.mp4":"Bumrah-Yorker-V2.mp4";
+  dl.hidden=false;dl.click();msg.textContent="Export ready hai. Download shuru na ho toh Save MP4 dabao."
+ }catch(e){msg.textContent="Export ruk gaya. "+e.message}
+ finally{busy=false;bar.hidden=true;controls();preview()}
+};
+</script>
+</html>

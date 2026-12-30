@@ -1,0 +1,26 @@
+# Private footage and generated media
+Raw Footage/
+B-roll/
+References/
+~/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.pcm
+*.raw
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.zip
+*.cube
+*.drp
+*.exe
+__pycache__/
+*.pyc
+node_modules/
+Encoder/
+.env
+.env.*
+*.log

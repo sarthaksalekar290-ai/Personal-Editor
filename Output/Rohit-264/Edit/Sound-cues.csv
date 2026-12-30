@@ -1,0 +1,42 @@
+Frame,Time,Sound,Peak before panning dBFS
+11,0.367,Air,-31
+34,1.134,Willow contact,-18
+35,1.168,Air,-30
+53,1.768,Soft landing,-25
+121,4.037,Soft landing,-24
+248,8.275,Willow contact,-23
+261,8.709,Willow contact,-28
+411,13.714,Paper,-30
+453,15.115,Coin,-26
+460,15.349,Coin,-26
+467,15.582,Coin,-26
+509,16.984,Paper,-30
+520,17.351,Soft landing,-23
+523,17.451,Stadium wash,-36
+523,17.451,Stadium wash,-36
+695,23.19,Willow contact,-19
+709,23.657,Air,-29
+804,26.827,Air,-32
+831,27.728,Willow contact,-24
+888,29.63,Soft landing,-25
+957,31.932,Score flap,-31
+963,32.132,Score flap,-31
+1000,33.367,Willow contact,-23
+1004,33.5,Score flap,-31
+1012,33.767,Score flap,-31
+1020,34.034,Score flap,-31
+1027,34.268,Score flap,-31
+1030,34.368,Willow contact,-23
+1033,34.468,Score flap,-31
+1038,34.635,Score flap,-31
+1042,34.768,Score flap,-31
+1046,34.902,Score flap,-31
+1048,34.968,Stadium wash,-29.5
+1048,34.968,Stadium wash,-29.5
+1050,35.035,Score flap,-24
+1053,35.135,Soft landing,-19
+1284,42.843,Soft landing,-22
+1410,47.047,Air,-32
+1450,48.382,Score flap,-25
+1492,49.783,Score flap,-26
+1562,52.119,Soft landing,-22

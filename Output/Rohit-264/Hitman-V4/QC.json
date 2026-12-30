@@ -1,0 +1,14 @@
+{
+  "picture_frames": 1718,
+  "duration_seconds": 57.323933333333336,
+  "fps": "30000/1001",
+  "opening_identical_packets": 599,
+  "sound_samples": 2751549,
+  "audio_correlation": 0.9999406630744172,
+  "stereo_correlation": 0.9920403159212132,
+  "AAC LUFS and dBTP": [
+    -13.9,
+    -2.1
+  ],
+  "sha256": "d7aa311d3b99317d2649b1120aaf67a5c27aec31339b8c880e6808a496cd3a64"
+}

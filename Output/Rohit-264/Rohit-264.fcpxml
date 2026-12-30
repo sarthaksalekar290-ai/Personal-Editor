@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.8">
+  <resources>
+    <format id="r1" frameDuration="1001/30000s" width="1080" height="1920" colorSpace="1-1-1 (Rec. 709)" />
+    <format id="r8" name="FFVideoFormatRateUndefined" />
+    <asset id="r2" name="Presenter.mp4" src="Output/Rohit-264/Edit/Presenter.mp4" start="0s" duration="1719718/30000s" format="r1" hasVideo="1" />
+    <asset id="r3" name="Graphics.mp4" src="Output/Rohit-264/Edit/Graphics.mp4" start="0s" duration="810810/30000s" format="r1" hasVideo="1" />
+    <asset id="r4" name="BackType.mov" src="Output/Rohit-264/Edit/BackType.mov" start="0s" duration="1719718/30000s" format="r1" hasVideo="1" />
+    <asset id="r5" name="FrontType.mov" src="Output/Rohit-264/Edit/FrontType.mov" start="0s" duration="1719718/30000s" format="r1" hasVideo="1" />
+    <asset id="r6" name="Voice.wav" src="Output/Rohit-264/Edit/Voice.wav" start="0s" duration="1719718/30000s" format="r8" hasAudio="1" audioChannels="2" audioSources="1" audioRate="48000" />
+    <asset id="r7" name="Effects.wav" src="Output/Rohit-264/Edit/Effects.wav" start="0s" duration="1719718/30000s" format="r8" hasAudio="1" audioChannels="2" audioSources="1" audioRate="48000" />
+  </resources>
+  <library>
+    <event name="Personal Editor">
+      <project name="How he Became Hitman of Cricket">
+        <sequence format="r1" duration="1719718/30000s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="A + B | Sarthak" offset="0s" start="0s" duration="1719718/30000s" ref="r2" format="r1">
+              <asset-clip ref="r3" name="suspense" lane="1" offset="34034/30000s" start="0s" duration="45045/30000s" format="r1" />
+              <asset-clip ref="r3" name="practice" lane="1" offset="247247/30000s" start="45045/30000s" duration="80080/30000s" format="r1" />
+              <asset-clip ref="r3" name="fees" lane="1" offset="408408/30000s" start="125125/30000s" duration="89089/30000s" format="r1" />
+              <asset-clip ref="r3" name="ticket" lane="1" offset="510510/30000s" start="214214/30000s" duration="79079/30000s" format="r1" />
+              <asset-clip ref="r3" name="thirdman" lane="1" offset="695695/30000s" start="293293/30000s" duration="153153/30000s" format="r1" />
+              <asset-clip ref="r3" name="milestones" lane="1" offset="949949/30000s" start="446446/30000s" duration="169169/30000s" format="r1" />
+              <asset-clip ref="r3" name="margin" lane="1" offset="1412411/30000s" start="615615/30000s" duration="195195/30000s" format="r1" />
+              <asset-clip ref="r4" name="BackType.mov" offset="0s" start="0s" duration="1719718/30000s" lane="2" format="r1" />
+              <asset-clip ref="r5" name="FrontType.mov" offset="0s" start="0s" duration="1719718/30000s" lane="3" format="r1" />
+              <asset-clip ref="r6" name="Voice.wav" offset="0s" start="0s" duration="1719718/30000s" lane="-1" audioRole="dialogue">
+                <adjust-volume amount="-0.36dB" />
+              </asset-clip>
+              <asset-clip ref="r7" name="Effects.wav" offset="0s" start="0s" duration="1719718/30000s" lane="-2" audioRole="effects">
+                <adjust-volume amount="5.44dB" />
+              </asset-clip>
+              <marker start="0s" duration="1001/30000s" value="A | Hook • pull 1.18 to 1.02" />
+              <marker start="34034/30000s" duration="1001/30000s" value="A / suspense | Aerial ball • hold at f52" />
+              <marker start="79079/30000s" duration="1001/30000s" value="A | Question • shallow push" />
+              <marker start="164164/30000s" duration="1001/30000s" value="B | Family • calm" />
+              <marker start="247247/30000s" duration="1001/30000s" value="B / practice | Childhood • roll" />
+              <marker start="327327/30000s" duration="1001/30000s" value="B | Family finances • slow drift" />
+              <marker start="408408/30000s" duration="1001/30000s" value="B / fees | Help • overhead" />
+              <marker start="497497/30000s" duration="1001/30000s" value="A | Return • match cut" />
+              <marker start="510510/30000s" duration="1001/30000s" value="A / ticket | Date • match pass lands at f524" />
+              <marker start="589589/30000s" duration="1001/30000s" value="A | Comeback • push in" />
+              <marker start="674674/30000s" duration="1001/30000s" value="B | 4 runs • hold" />
+              <marker start="695695/30000s" duration="1001/30000s" value="B / thirdman | Catch • lift, slow near f767, fall at f823" />
+              <marker start="848848/30000s" duration="1001/30000s" value="A | Second chance • release" />
+              <marker start="912912/30000s" duration="1001/30000s" value="B | Pace resets • steady" />
+              <marker start="949949/30000s" duration="1001/30000s" value="B / milestones | Acceleration • changing scoreboard" />
+              <marker start="1119118/30000s" duration="1001/30000s" value="A | Recall • push and pause" />
+              <marker start="1211210/30000s" duration="1001/30000s" value="A | Record • widen for hand" />
+              <marker start="1341340/30000s" duration="1001/30000s" value="B | Opponent • measured" />
+              <marker start="1412411/30000s" duration="1001/30000s" value="B / margin | Comparison • shared scale" />
+              <marker start="1607606/30000s" duration="1001/30000s" value="A | CTA • steady eye contact" />
+            </asset-clip>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

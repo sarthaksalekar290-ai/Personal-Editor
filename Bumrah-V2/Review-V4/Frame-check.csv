@@ -1,0 +1,1791 @@
+frame,time,layer,mean_change,highlights_caption_roi,mean_luma
+0,0.0,*Bumrah / aakhirkar / world ka,0.0,242,79.5
+1,0.0334,*Bumrah / aakhirkar / world ka,4.806,477,80.09
+2,0.0667,*Bumrah / aakhirkar / world ka,7.605,756,80.25
+3,0.1001,*Bumrah / aakhirkar / world ka,9.045,806,80.31
+4,0.1335,*Bumrah / aakhirkar / world ka,9.658,839,80.23
+5,0.1668,*Bumrah / aakhirkar / world ka,9.646,842,80.3
+6,0.2002,*Bumrah / aakhirkar / world ka,9.906,837,80.16
+7,0.2336,*Bumrah / aakhirkar / world ka,9.668,823,80.44
+8,0.2669,*Bumrah / aakhirkar / world ka,8.841,822,80.41
+9,0.3003,*Bumrah / aakhirkar / world ka,7.431,815,80.52
+10,0.3337,*Bumrah / aakhirkar / world ka,5.6,806,80.41
+11,0.367,*Bumrah / aakhirkar / world ka,4.008,806,80.3
+12,0.4004,*Bumrah / aakhirkar / world ka,4.372,926,80.04
+13,0.4338,*Bumrah / aakhirkar / world ka,5.018,1072,80.09
+14,0.4671,*Bumrah / aakhirkar / world ka,4.235,975,79.69
+15,0.5005,*Bumrah / aakhirkar / world ka,3.237,962,79.45
+16,0.5339,*Bumrah / aakhirkar / world ka,2.66,981,79.5
+17,0.5672,*Bumrah / aakhirkar / world ka,2.545,996,79.67
+18,0.6006,*Bumrah / aakhirkar / world ka,2.264,1016,79.51
+19,0.634,*Bumrah / aakhirkar / world ka,2.007,1015,79.55
+20,0.6673,*Bumrah / aakhirkar / world ka,2.405,1006,79.27
+21,0.7007,*Bumrah / aakhirkar / world ka,2.396,997,79.21
+22,0.7341,*Bumrah / aakhirkar / world ka,2.421,963,78.95
+23,0.7674,*Bumrah / aakhirkar / world ka,2.513,915,78.72
+24,0.8008,*Bumrah / aakhirkar / world ka,2.566,887,78.27
+25,0.8342,*Bumrah / aakhirkar / world ka,2.811,873,78.3
+26,0.8675,*Bumrah / aakhirkar / world ka,2.862,898,78.28
+27,0.9009,*Bumrah / aakhirkar / world ka,3.039,907,78.57
+28,0.9343,*Bumrah / aakhirkar / world ka,3.044,1028,78.75
+29,0.9676,*Bumrah / aakhirkar / world ka,3.056,1163,79.11
+30,1.001,*Bumrah / aakhirkar / world ka,2.29,1167,78.93
+31,1.0344,*Bumrah / aakhirkar / world ka,2.868,1159,79.1
+32,1.0677,*Bumrah / aakhirkar / world ka,4.236,1171,78.9
+33,1.1011,*Bumrah / aakhirkar / world ka,5.279,1139,79.0
+34,1.1345,*Bumrah / aakhirkar / world ka,5.747,1159,79.24
+35,1.1678,*Bumrah / aakhirkar / world ka,6.018,1227,79.73
+36,1.2012,*Bumrah / aakhirkar / world ka,5.874,1228,79.78
+37,1.2346,*Bumrah / aakhirkar / world ka,6.027,1231,80.31
+38,1.2679,*Bumrah / aakhirkar / world ka,6.321,1242,80.46
+39,1.3013,*Bumrah / aakhirkar / world ka,6.344,1257,80.63
+40,1.3347,*Bumrah / aakhirkar / world ka,6.392,1256,80.63
+41,1.368,*Bumrah / aakhirkar / world ka,6.671,1202,80.59
+42,1.4014,*Bumrah / aakhirkar / world ka,7.308,699,79.6
+43,1.4348,fastest / *bowler / kaise bana?,9.446,135,78.76
+44,1.4681,fastest / *bowler / kaise bana?,5.911,184,78.85
+45,1.5015,fastest / *bowler / kaise bana?,5.49,342,79.27
+46,1.5349,fastest / *bowler / kaise bana?,4.043,354,79.28
+47,1.5682,fastest / *bowler / kaise bana?,2.603,354,79.38
+48,1.6016,fastest / *bowler / kaise bana?,2.435,359,79.25
+49,1.635,fastest / *bowler / kaise bana?,2.605,353,79.47
+50,1.6683,fastest / *bowler / kaise bana?,2.848,348,79.33
+51,1.7017,fastest / *bowler / kaise bana?,3.151,347,79.33
+52,1.7351,fastest / *bowler / kaise bana?,3.453,342,79.16
+53,1.7684,fastest / *bowler / kaise bana?,12.702,373,79.7
+54,1.8018,fastest / *bowler / kaise bana?,2.77,384,79.64
+55,1.8352,fastest / *bowler / kaise bana?,2.713,381,79.78
+56,1.8685,fastest / *bowler / kaise bana?,2.305,381,79.55
+57,1.9019,fastest / *bowler / kaise bana?,2.589,380,79.87
+58,1.9353,fastest / *bowler / kaise bana?,4.289,401,80.75
+59,1.9686,fastest / *bowler / kaise bana?,4.494,559,81.37
+60,2.002,fastest / *bowler / kaise bana?,4.58,819,81.79
+61,2.0354,fastest / *bowler / kaise bana?,4.0,896,82.3
+62,2.0687,fastest / *bowler / kaise bana?,3.407,915,82.43
+63,2.1021,fastest / *bowler / kaise bana?,2.987,915,82.63
+64,2.1355,fastest / *bowler / kaise bana?,2.913,917,82.72
+65,2.1688,fastest / *bowler / kaise bana?,2.503,917,83.11
+66,2.2022,fastest / *bowler / kaise bana?,2.344,911,83.1
+67,2.2356,fastest / *bowler / kaise bana?,2.435,919,83.4
+68,2.2689,fastest / *bowler / kaise bana?,2.228,914,83.36
+69,2.3023,fastest / *bowler / kaise bana?,2.06,915,83.64
+70,2.3357,fastest / *bowler / kaise bana?,1.797,915,83.74
+71,2.369,fastest / *bowler / kaise bana?,1.453,926,83.84
+72,2.4024,fastest / *bowler / kaise bana?,1.506,923,83.57
+73,2.4358,fastest / *bowler / kaise bana?,1.677,934,83.8
+74,2.4691,fastest / *bowler / kaise bana?,2.399,933,84.27
+75,2.5025,fastest / *bowler / kaise bana?,2.92,1103,84.81
+76,2.5359,fastest / *bowler / kaise bana?,3.596,1261,85.35
+77,2.5692,fastest / *bowler / kaise bana?,2.957,1297,85.79
+78,2.6026,fastest / *bowler / kaise bana?,3.082,1297,85.85
+79,2.636,fastest / *bowler / kaise bana?,3.666,1332,86.25
+80,2.6693,fastest / *bowler / kaise bana?,3.898,1354,86.23
+81,2.7027,fastest / *bowler / kaise bana?,4.11,1368,86.36
+82,2.7361,fastest / *bowler / kaise bana?,4.145,1359,86.35
+83,2.7694,fastest / *bowler / kaise bana?,3.686,1366,86.4
+84,2.8028,fastest / *bowler / kaise bana?,3.453,1362,86.23
+85,2.8362,fastest / *bowler / kaise bana?,3.479,1366,86.58
+86,2.8695,fastest / *bowler / kaise bana?,3.176,1361,86.52
+87,2.9029,fastest / *bowler / kaise bana?,2.859,1372,86.59
+88,2.9363,fastest / *bowler / kaise bana?,2.841,1364,86.53
+89,2.9696,fastest / *bowler / kaise bana?,2.729,1374,86.68
+90,3.003,fastest / *bowler / kaise bana?,2.681,1375,86.61
+91,3.0364,fastest / *bowler / kaise bana?,2.463,1378,86.86
+92,3.0697,fastest / *bowler / kaise bana?,2.353,1377,86.79
+93,3.1031,fastest / *bowler / kaise bana?,2.213,1372,87.02
+94,3.1365,fastest / *bowler / kaise bana?,2.058,1367,87.07
+95,3.1698,fastest / *bowler / kaise bana?,1.865,1371,87.19
+96,3.2032,fastest / *bowler / kaise bana?,2.137,1307,86.66
+97,3.2366,fastest / *bowler / kaise bana?,2.984,757,85.76
+98,3.2699,Aur woh / itne achhe se / *yorker ball,5.178,247,83.77
+99,3.3033,Aur woh / itne achhe se / *yorker ball,1.523,272,83.63
+100,3.3367,Aur woh / itne achhe se / *yorker ball,2.049,349,84.12
+101,3.37,Aur woh / itne achhe se / *yorker ball,2.875,351,83.98
+102,3.4034,Aur woh / itne achhe se / *yorker ball,5.831,349,83.76
+103,3.4368,Aur woh / itne achhe se / *yorker ball,8.15,355,83.06
+104,3.4701,Aur woh / itne achhe se / *yorker ball,9.244,358,82.46
+105,3.5035,Aur woh / itne achhe se / *yorker ball,9.366,351,81.59
+106,3.5369,Aur woh / itne achhe se / *yorker ball,45.847,185,88.39
+107,3.5702,Aur woh / itne achhe se / *yorker ball,6.967,186,87.98
+108,3.6036,Aur woh / itne achhe se / *yorker ball,4.082,185,87.5
+109,3.637,Aur woh / itne achhe se / *yorker ball,2.668,187,87.17
+110,3.6703,Aur woh / itne achhe se / *yorker ball,2.546,187,86.64
+111,3.7037,Aur woh / itne achhe se / *yorker ball,2.572,186,86.93
+112,3.7371,Aur woh / itne achhe se / *yorker ball,2.863,268,87.1
+113,3.7704,Aur woh / itne achhe se / *yorker ball,3.348,463,87.43
+114,3.8038,Aur woh / itne achhe se / *yorker ball,2.556,480,87.19
+115,3.8372,Aur woh / itne achhe se / *yorker ball,2.103,486,87.52
+116,3.8705,Aur woh / itne achhe se / *yorker ball,1.778,486,87.5
+117,3.9039,Aur woh / itne achhe se / *yorker ball,1.602,487,87.53
+118,3.9373,Aur woh / itne achhe se / *yorker ball,1.923,488,87.48
+119,3.9706,Aur woh / itne achhe se / *yorker ball,2.046,486,87.6
+120,4.004,Aur woh / itne achhe se / *yorker ball,2.314,486,87.55
+121,4.0374,Aur woh / itne achhe se / *yorker ball,2.243,487,87.72
+122,4.0707,Aur woh / itne achhe se / *yorker ball,2.309,486,87.54
+123,4.1041,Aur woh / itne achhe se / *yorker ball,2.411,487,87.76
+124,4.1375,Aur woh / itne achhe se / *yorker ball,2.425,490,87.83
+125,4.1708,Aur woh / itne achhe se / *yorker ball,2.309,490,87.94
+126,4.2042,Aur woh / itne achhe se / *yorker ball,3.762,488,88.24
+127,4.2376,Aur woh / itne achhe se / *yorker ball,3.821,611,88.63
+128,4.2709,Aur woh / itne achhe se / *yorker ball,3.901,917,88.79
+129,4.3043,Aur woh / itne achhe se / *yorker ball,3.605,1000,88.91
+130,4.3377,Aur woh / itne achhe se / *yorker ball,2.851,1028,88.88
+131,4.371,Aur woh / itne achhe se / *yorker ball,1.917,1020,89.16
+132,4.4044,Aur woh / itne achhe se / *yorker ball,1.991,1031,89.32
+133,4.4378,Aur woh / itne achhe se / *yorker ball,1.928,1033,89.92
+134,4.4711,Aur woh / itne achhe se / *yorker ball,1.71,1026,90.12
+135,4.5045,Aur woh / itne achhe se / *yorker ball,1.613,1033,90.45
+136,4.5379,Aur woh / itne achhe se / *yorker ball,1.925,1035,90.71
+137,4.5712,Aur woh / itne achhe se / *yorker ball,2.536,1030,91.31
+138,4.6046,Aur woh / itne achhe se / *yorker ball,3.107,1031,91.89
+139,4.638,Aur woh / itne achhe se / *yorker ball,3.448,1031,92.76
+140,4.6713,Aur woh / itne achhe se / *yorker ball,3.791,1024,92.82
+141,4.7047,Aur woh / itne achhe se / *yorker ball,4.129,1022,92.36
+142,4.7381,Aur woh / itne achhe se / *yorker ball,4.231,1020,91.42
+143,4.7714,Aur woh / itne achhe se / *yorker ball,4.067,1018,90.92
+144,4.8048,Aur woh / itne achhe se / *yorker ball,3.702,1023,90.39
+145,4.8382,Aur woh / itne achhe se / *yorker ball,3.674,1024,90.28
+146,4.8715,Aur woh / itne achhe se / *yorker ball,3.19,1035,90.03
+147,4.9049,Aur woh / itne achhe se / *yorker ball,2.876,1051,90.14
+148,4.9383,Aur woh / itne achhe se / *yorker ball,2.83,1050,90.25
+149,4.9716,Aur woh / itne achhe se / *yorker ball,2.838,994,90.09
+150,5.005,Aur woh / itne achhe se / *yorker ball,3.962,513,89.27
+151,5.0384,original graphics,41.691,223,74.41
+152,5.0717,original graphics,16.018,378,67.44
+153,5.1051,original graphics,5.916,489,65.28
+154,5.1385,original graphics,1.357,482,65.14
+155,5.1718,original graphics,0.938,514,65.42
+156,5.2052,original graphics,0.896,540,65.4
+157,5.2386,original graphics,1.024,598,65.65
+158,5.2719,original graphics,1.174,633,65.93
+159,5.3053,original graphics,1.224,605,66.17
+160,5.3387,original graphics,1.561,577,66.31
+161,5.372,original graphics,1.719,624,66.67
+162,5.4054,original graphics,1.565,625,67.0
+163,5.4388,original graphics,1.361,632,67.19
+164,5.4721,original graphics,1.425,596,67.14
+165,5.5055,original graphics,1.522,605,67.43
+166,5.5389,original graphics,1.544,586,67.75
+167,5.5722,original graphics,1.486,583,67.94
+168,5.6056,original graphics,1.563,573,67.92
+169,5.639,original graphics,1.653,610,68.22
+170,5.6723,original graphics,1.37,640,68.51
+171,5.7057,original graphics,1.282,634,68.65
+172,5.7391,original graphics,1.165,624,68.58
+173,5.7724,original graphics,1.103,621,68.82
+174,5.8058,original graphics,0.987,605,69.02
+175,5.8392,original graphics,0.86,658,69.22
+176,5.8725,original graphics,1.096,751,69.26
+177,5.9059,original graphics,1.099,814,69.57
+178,5.9393,original graphics,0.923,777,69.8
+179,5.9726,original graphics,0.746,714,69.97
+180,6.006,original graphics,0.748,710,69.92
+181,6.0394,original graphics,0.67,727,70.07
+182,6.0727,original graphics,2.031,564,69.45
+183,6.1061,original graphics,43.898,44,67.21
+184,6.1395,original graphics,0.921,43,67.88
+185,6.1728,original graphics,0.542,43,67.78
+186,6.2062,original graphics,0.714,43,67.98
+187,6.2396,original graphics,0.968,43,67.5
+188,6.2729,original graphics,1.95,43,68.74
+189,6.3063,original graphics,1.367,43,68.95
+190,6.3397,original graphics,1.183,43,69.4
+191,6.373,original graphics,1.395,43,69.07
+192,6.4064,original graphics,1.717,60,69.97
+193,6.4398,original graphics,1.475,124,69.94
+194,6.4731,original graphics,1.339,119,70.28
+195,6.5065,original graphics,1.365,119,69.79
+196,6.5399,original graphics,1.505,119,70.42
+197,6.5732,original graphics,1.307,119,70.28
+198,6.6066,original graphics,1.371,119,70.58
+199,6.64,original graphics,1.525,119,70.1
+200,6.6733,original graphics,1.637,131,70.75
+201,6.7067,original graphics,2.549,33,69.96
+202,6.7401,original graphics,1.625,59,70.32
+203,6.7734,original graphics,1.674,55,69.83
+204,6.8068,original graphics,1.702,58,70.5
+205,6.8402,original graphics,1.48,59,70.36
+206,6.8735,original graphics,1.466,59,70.7
+207,6.9069,original graphics,1.709,59,70.2
+208,6.9403,original graphics,1.766,58,70.86
+209,6.9736,original graphics,1.836,57,70.95
+210,7.007,original graphics,2.057,58,71.55
+211,7.0404,original graphics,2.151,98,71.25
+212,7.0737,original graphics,1.978,198,71.94
+213,7.1071,original graphics,1.65,225,71.84
+214,7.1405,original graphics,1.489,226,72.14
+215,7.1738,original graphics,1.594,227,71.61
+216,7.2072,original graphics,1.589,225,72.2
+217,7.2406,original graphics,1.379,225,72.08
+218,7.2739,original graphics,1.401,226,72.37
+219,7.3073,original graphics,1.547,227,71.85
+220,7.3407,original graphics,1.343,226,72.49
+221,7.374,original graphics,1.316,226,72.33
+222,7.4074,original graphics,1.313,221,72.61
+223,7.4408,original graphics,1.465,218,72.11
+224,7.4741,original graphics,1.455,218,72.67
+225,7.5075,original graphics,1.234,213,72.49
+226,7.5409,original graphics,2.524,66,72.03
+227,7.5742,original graphics,1.44,78,71.56
+228,7.6076,original graphics,1.263,83,72.12
+229,7.641,original graphics,0.96,88,71.93
+230,7.6743,original graphics,0.931,89,72.18
+231,7.7077,original graphics,1.037,87,71.74
+232,7.7411,original graphics,0.851,87,72.08
+233,7.7744,original graphics,0.725,88,71.95
+234,7.8078,Sunna zaroor.,48.001,0,90.13
+235,7.8412,Sunna zaroor.,2.493,136,90.58
+236,7.8745,Sunna zaroor.,1.692,164,90.71
+237,7.9079,Sunna zaroor.,0.961,165,90.68
+238,7.9413,Sunna zaroor.,9.195,166,90.34
+239,7.9746,Sunna zaroor.,2.85,165,90.29
+240,8.008,Sunna zaroor.,1.924,165,90.38
+241,8.0414,Sunna zaroor.,1.836,165,90.79
+242,8.0747,Sunna zaroor.,2.837,164,91.03
+243,8.1081,Sunna zaroor.,3.847,165,91.06
+244,8.1415,Sunna zaroor.,3.129,168,90.99
+245,8.1748,Sunna zaroor.,4.19,166,91.32
+246,8.2082,Sunna zaroor.,4.696,169,91.14
+247,8.2416,Sunna zaroor.,4.732,167,91.58
+248,8.2749,Sunna zaroor.,4.601,167,91.54
+249,8.3083,Sunna zaroor.,4.503,167,91.59
+250,8.3417,Sunna zaroor.,4.379,166,91.54
+251,8.375,Sunna zaroor.,3.79,167,91.72
+252,8.4084,Sunna zaroor.,3.187,166,91.73
+253,8.4418,Sunna zaroor.,2.808,166,91.92
+254,8.4751,Sunna zaroor.,2.402,167,91.77
+255,8.5085,Sunna zaroor.,1.951,167,92.0
+256,8.5419,Sunna zaroor.,1.686,167,92.08
+257,8.5752,Sunna zaroor.,1.382,167,92.25
+258,8.6086,Sunna zaroor.,1.355,158,92.0
+259,8.642,Sunna zaroor.,2.075,51,91.98
+260,8.6753,*Bachpan / mein hi / Jasprit ke papa,3.528,0,91.59
+261,8.7087,*Bachpan / mein hi / Jasprit ke papa,2.916,109,91.72
+262,8.7421,*Bachpan / mein hi / Jasprit ke papa,3.537,385,91.74
+263,8.7754,*Bachpan / mein hi / Jasprit ke papa,4.044,443,91.81
+264,8.8088,*Bachpan / mein hi / Jasprit ke papa,4.107,472,91.52
+265,8.8422,*Bachpan / mein hi / Jasprit ke papa,3.637,470,91.37
+266,8.8755,*Bachpan / mein hi / Jasprit ke papa,3.932,471,90.92
+267,8.9089,*Bachpan / mein hi / Jasprit ke papa,3.944,468,90.79
+268,8.9423,*Bachpan / mein hi / Jasprit ke papa,3.927,467,90.61
+269,8.9756,*Bachpan / mein hi / Jasprit ke papa,4.121,469,90.45
+270,9.009,*Bachpan / mein hi / Jasprit ke papa,4.751,467,90.14
+271,9.0424,*Bachpan / mein hi / Jasprit ke papa,4.275,471,90.08
+272,9.0757,*Bachpan / mein hi / Jasprit ke papa,46.721,733,82.05
+273,9.1091,*Bachpan / mein hi / Jasprit ke papa,3.356,817,83.47
+274,9.1425,*Bachpan / mein hi / Jasprit ke papa,3.329,959,85.18
+275,9.1758,*Bachpan / mein hi / Jasprit ke papa,2.094,992,85.97
+276,9.2092,*Bachpan / mein hi / Jasprit ke papa,1.69,1009,86.43
+277,9.2426,*Bachpan / mein hi / Jasprit ke papa,1.636,1030,87.1
+278,9.2759,*Bachpan / mein hi / Jasprit ke papa,1.362,1031,87.21
+279,9.3093,*Bachpan / mein hi / Jasprit ke papa,1.632,1044,87.39
+280,9.3427,*Bachpan / mein hi / Jasprit ke papa,1.888,1053,87.48
+281,9.376,*Bachpan / mein hi / Jasprit ke papa,1.981,1061,87.67
+282,9.4094,*Bachpan / mein hi / Jasprit ke papa,2.041,1062,87.55
+283,9.4428,*Bachpan / mein hi / Jasprit ke papa,2.289,1059,87.74
+284,9.4761,*Bachpan / mein hi / Jasprit ke papa,2.196,1068,87.55
+285,9.5095,*Bachpan / mein hi / Jasprit ke papa,2.726,1056,88.2
+286,9.5429,*Bachpan / mein hi / Jasprit ke papa,3.983,1192,88.83
+287,9.5762,*Bachpan / mein hi / Jasprit ke papa,5.167,1382,89.72
+288,9.6096,*Bachpan / mein hi / Jasprit ke papa,4.096,1396,89.81
+289,9.643,*Bachpan / mein hi / Jasprit ke papa,2.766,1383,90.38
+290,9.6763,*Bachpan / mein hi / Jasprit ke papa,2.733,1365,90.31
+291,9.7097,*Bachpan / mein hi / Jasprit ke papa,2.744,1362,90.27
+292,9.7431,*Bachpan / mein hi / Jasprit ke papa,2.908,1357,90.08
+293,9.7764,*Bachpan / mein hi / Jasprit ke papa,3.062,1368,90.2
+294,9.8098,*Bachpan / mein hi / Jasprit ke papa,2.948,1370,89.94
+295,9.8432,*Bachpan / mein hi / Jasprit ke papa,3.079,1356,89.89
+296,9.8765,*Bachpan / mein hi / Jasprit ke papa,2.842,1334,89.64
+297,9.9099,*Bachpan / mein hi / Jasprit ke papa,2.597,1330,89.72
+298,9.9433,*Bachpan / mein hi / Jasprit ke papa,2.486,1338,89.68
+299,9.9766,*Bachpan / mein hi / Jasprit ke papa,2.242,1320,89.57
+300,10.01,*Bachpan / mein hi / Jasprit ke papa,2.616,1311,89.58
+301,10.0434,*Bachpan / mein hi / Jasprit ke papa,2.698,1297,90.0
+302,10.0767,*Bachpan / mein hi / Jasprit ke papa,2.522,1312,90.1
+303,10.1101,*Bachpan / mein hi / Jasprit ke papa,2.638,1314,90.27
+304,10.1435,*Bachpan / mein hi / Jasprit ke papa,2.586,1323,90.16
+305,10.1768,*Bachpan / mein hi / Jasprit ke papa,2.383,1324,90.38
+306,10.2102,*Bachpan / mein hi / Jasprit ke papa,2.255,1315,90.3
+307,10.2436,*Bachpan / mein hi / Jasprit ke papa,2.285,1326,90.5
+308,10.2769,*Bachpan / mein hi / Jasprit ke papa,2.347,1313,90.32
+309,10.3103,*Bachpan / mein hi / Jasprit ke papa,2.288,1313,90.42
+310,10.3437,*Bachpan / mein hi / Jasprit ke papa,2.088,1313,90.4
+311,10.377,*Bachpan / mein hi / Jasprit ke papa,1.748,1312,90.42
+312,10.4104,*Bachpan / mein hi / Jasprit ke papa,1.582,1295,90.17
+313,10.4438,*Bachpan / mein hi / Jasprit ke papa,1.818,1242,90.13
+314,10.4771,*Bachpan / mein hi / Jasprit ke papa,2.294,743,89.2
+315,10.5105,dehant ho chuka tha.,4.5,364,88.01
+316,10.5439,dehant ho chuka tha.,2.568,566,88.13
+317,10.5772,dehant ho chuka tha.,2.63,642,88.55
+318,10.6106,dehant ho chuka tha.,2.167,648,88.33
+319,10.644,dehant ho chuka tha.,2.122,659,88.28
+320,10.6773,dehant ho chuka tha.,2.178,648,87.93
+321,10.7107,dehant ho chuka tha.,2.464,639,87.77
+322,10.7441,dehant ho chuka tha.,2.401,622,87.54
+323,10.7774,dehant ho chuka tha.,2.242,621,87.51
+324,10.8108,dehant ho chuka tha.,2.459,618,87.37
+325,10.8442,dehant ho chuka tha.,2.975,630,87.88
+326,10.8775,dehant ho chuka tha.,3.517,647,88.32
+327,10.9109,dehant ho chuka tha.,4.228,674,89.21
+328,10.9443,dehant ho chuka tha.,4.837,711,90.08
+329,10.9776,dehant ho chuka tha.,5.057,674,89.02
+330,11.011,dehant ho chuka tha.,5.615,607,86.94
+331,11.0444,dehant ho chuka tha.,5.331,544,84.3
+332,11.0777,dehant ho chuka tha.,4.836,508,82.04
+333,11.1111,dehant ho chuka tha.,4.027,474,80.58
+334,11.1445,dehant ho chuka tha.,3.839,433,78.86
+335,11.1778,dehant ho chuka tha.,3.502,402,78.05
+336,11.2112,dehant ho chuka tha.,3.394,392,77.49
+337,11.2446,dehant ho chuka tha.,3.447,365,77.51
+338,11.2779,dehant ho chuka tha.,3.266,350,77.24
+339,11.3113,dehant ho chuka tha.,3.083,336,77.07
+340,11.3447,dehant ho chuka tha.,2.727,328,76.87
+341,11.378,dehant ho chuka tha.,2.578,324,76.93
+342,11.4114,dehant ho chuka tha.,2.538,312,76.64
+343,11.4448,dehant ho chuka tha.,2.396,313,76.75
+344,11.4781,dehant ho chuka tha.,1.99,313,76.48
+345,11.5115,dehant ho chuka tha.,1.863,308,76.44
+346,11.5449,dehant ho chuka tha.,1.714,309,76.37
+347,11.5782,dehant ho chuka tha.,1.484,307,76.33
+348,11.6116,dehant ho chuka tha.,1.527,299,75.92
+349,11.645,dehant ho chuka tha.,1.709,152,75.61
+350,11.6783,Unki mummy ne hi,16.743,107,75.85
+351,11.7117,Unki mummy ne hi,3.29,281,76.44
+352,11.7451,Unki mummy ne hi,4.732,365,77.33
+353,11.7784,Unki mummy ne hi,6.171,373,78.91
+354,11.8118,Unki mummy ne hi,6.448,384,80.14
+355,11.8452,Unki mummy ne hi,4.468,380,80.1
+356,11.8785,Unki mummy ne hi,4.789,383,80.29
+357,11.9119,Unki mummy ne hi,5.797,380,79.07
+358,11.9453,Unki mummy ne hi,5.08,376,77.75
+359,11.9786,Unki mummy ne hi,4.32,375,77.1
+360,12.012,Unki mummy ne hi,3.931,377,76.5
+361,12.0454,Unki mummy ne hi,3.103,381,76.44
+362,12.0787,Unki mummy ne hi,2.683,376,76.26
+363,12.1121,Unki mummy ne hi,3.131,375,76.62
+364,12.1455,Unki mummy ne hi,4.212,374,76.91
+365,12.1788,Unki mummy ne hi,4.163,373,77.09
+366,12.2122,Unki mummy ne hi,3.016,365,76.68
+367,12.2456,Unki mummy ne hi,2.61,366,76.88
+368,12.2789,Unki mummy ne hi,2.201,368,76.74
+369,12.3123,Unki mummy ne hi,1.799,371,76.88
+370,12.3457,Unki mummy ne hi,1.369,375,76.89
+371,12.379,Unki mummy ne hi,1.238,379,76.93
+372,12.4124,Unki mummy ne hi,1.109,374,76.67
+373,12.4458,Unki mummy ne hi,1.238,370,76.94
+374,12.4791,Unki mummy ne hi,1.109,370,76.84
+375,12.5125,Unki mummy ne hi,1.082,372,76.88
+376,12.5459,Unki mummy ne hi,1.209,371,76.81
+377,12.5792,Unki mummy ne hi,1.117,371,76.99
+378,12.6126,Unki mummy ne hi,1.619,369,76.81
+379,12.646,Unki mummy ne hi,1.718,369,76.94
+380,12.6793,Unki mummy ne hi,1.95,365,76.83
+381,12.7127,Unki mummy ne hi,2.741,344,76.83
+382,12.7461,Unki mummy ne hi,3.26,222,76.57
+383,12.7794,dono bachchon ki,4.081,127,76.39
+384,12.8128,dono bachchon ki,3.304,311,76.34
+385,12.8462,dono bachchon ki,3.159,363,76.9
+386,12.8795,dono bachchon ki,2.473,363,76.79
+387,12.9129,dono bachchon ki,2.044,358,76.94
+388,12.9463,dono bachchon ki,2.57,354,76.7
+389,12.9796,dono bachchon ki,3.397,348,76.61
+390,13.013,dono bachchon ki,3.12,347,76.3
+391,13.0464,dono bachchon ki,2.572,344,76.59
+392,13.0797,dono bachchon ki,3.946,341,76.85
+393,13.1131,dono bachchon ki,4.24,334,76.81
+394,13.1465,dono bachchon ki,3.838,328,76.64
+395,13.1798,dono bachchon ki,3.323,321,76.52
+396,13.2132,dono bachchon ki,2.774,317,76.06
+397,13.2466,dono bachchon ki,2.861,320,76.17
+398,13.2799,dono bachchon ki,3.222,320,75.86
+399,13.3133,dono bachchon ki,3.589,320,75.61
+400,13.3467,dono bachchon ki,3.609,318,75.38
+401,13.38,dono bachchon ki,3.387,322,75.24
+402,13.4134,dono bachchon ki,3.269,331,74.77
+403,13.4468,dono bachchon ki,3.14,328,74.6
+404,13.4801,dono bachchon ki,3.625,310,73.9
+405,13.5135,dono bachchon ki,4.203,159,73.31
+406,13.5469,parvarish ki.,4.913,55,72.75
+407,13.5802,parvarish ki.,4.501,147,72.79
+408,13.6136,parvarish ki.,4.175,171,72.55
+409,13.647,parvarish ki.,3.349,175,72.68
+410,13.6803,parvarish ki.,2.893,164,72.5
+411,13.7137,parvarish ki.,2.664,165,72.69
+412,13.7471,parvarish ki.,3.113,170,72.76
+413,13.7804,parvarish ki.,3.18,164,73.01
+414,13.8138,parvarish ki.,2.732,167,72.73
+415,13.8472,parvarish ki.,2.17,171,72.67
+416,13.8805,parvarish ki.,2.478,173,72.39
+417,13.9139,parvarish ki.,2.338,174,72.68
+418,13.9473,parvarish ki.,2.768,180,72.89
+419,13.9806,parvarish ki.,2.842,202,73.23
+420,14.014,parvarish ki.,2.81,209,73.24
+421,14.0474,parvarish ki.,2.201,212,73.53
+422,14.0807,parvarish ki.,1.563,211,73.44
+423,14.1141,parvarish ki.,1.406,216,73.48
+424,14.1475,parvarish ki.,1.417,219,73.36
+425,14.1808,parvarish ki.,1.203,220,73.54
+426,14.2142,parvarish ki.,1.469,219,73.34
+427,14.2476,parvarish ki.,1.327,222,73.45
+428,14.2809,parvarish ki.,1.131,225,73.26
+429,14.3143,parvarish ki.,0.919,222,73.42
+430,14.3477,parvarish ki.,0.604,222,73.43
+431,14.381,parvarish ki.,0.909,225,73.53
+432,14.4144,parvarish ki.,1.656,224,73.18
+433,14.4478,parvarish ki.,2.444,214,73.44
+434,14.4811,parvarish ki.,3.047,146,73.05
+435,14.5145,Aur unki family ke paas,3.932,86,73.17
+436,14.5479,Aur unki family ke paas,4.205,263,73.24
+437,14.5812,Aur unki family ke paas,3.817,357,73.78
+438,14.6146,Aur unki family ke paas,2.882,363,73.47
+439,14.648,Aur unki family ke paas,2.768,366,73.61
+440,14.6813,Aur unki family ke paas,2.781,364,73.59
+441,14.7147,Aur unki family ke paas,2.64,362,73.83
+442,14.7481,Aur unki family ke paas,3.099,368,74.28
+443,14.7814,Aur unki family ke paas,3.554,363,74.72
+444,14.8148,Aur unki family ke paas,43.733,269,82.05
+445,14.8482,Aur unki family ke paas,2.744,270,81.71
+446,14.8815,Aur unki family ke paas,3.11,268,80.93
+447,14.9149,Aur unki family ke paas,4.018,267,79.89
+448,14.9483,Aur unki family ke paas,3.146,263,79.26
+449,14.9816,Aur unki family ke paas,2.187,263,78.76
+450,15.015,Aur unki family ke paas,2.885,263,78.73
+451,15.0484,Aur unki family ke paas,3.272,264,78.97
+452,15.0817,Aur unki family ke paas,3.612,264,78.72
+453,15.1151,Aur unki family ke paas,3.193,265,78.68
+454,15.1485,Aur unki family ke paas,3.519,266,78.67
+455,15.1818,Aur unki family ke paas,2.786,267,78.56
+456,15.2152,Aur unki family ke paas,2.667,267,78.1
+457,15.2486,Aur unki family ke paas,2.852,265,78.27
+458,15.2819,Aur unki family ke paas,2.941,265,78.29
+459,15.3153,Aur unki family ke paas,2.39,265,78.36
+460,15.3487,Aur unki family ke paas,1.771,265,78.37
+461,15.382,Aur unki family ke paas,1.673,266,78.56
+462,15.4154,Aur unki family ke paas,1.636,266,78.42
+463,15.4488,Aur unki family ke paas,1.462,266,78.59
+464,15.4821,Aur unki family ke paas,1.181,266,78.43
+465,15.5155,Aur unki family ke paas,1.117,266,78.53
+466,15.5489,Aur unki family ke paas,0.984,266,78.57
+467,15.5822,Aur unki family ke paas,1.071,266,78.72
+468,15.6156,Aur unki family ke paas,1.105,267,78.56
+469,15.649,Aur unki family ke paas,1.048,266,78.83
+470,15.6823,Aur unki family ke paas,1.181,266,78.85
+471,15.7157,Aur unki family ke paas,1.473,266,78.94
+472,15.7491,Aur unki family ke paas,1.464,266,78.94
+473,15.7824,Aur unki family ke paas,1.763,267,78.91
+474,15.8158,Aur unki family ke paas,2.409,250,78.14
+475,15.8492,Aur unki family ke paas,2.324,68,77.67
+476,15.8825,paise itne / *kam the,3.486,0,77.09
+477,15.9159,paise itne / *kam the,2.836,79,77.52
+478,15.9493,paise itne / *kam the,3.563,266,77.85
+479,15.9826,paise itne / *kam the,2.799,264,77.63
+480,16.016,paise itne / *kam the,2.604,262,77.31
+481,16.0494,paise itne / *kam the,1.995,262,77.45
+482,16.0827,paise itne / *kam the,2.237,263,77.27
+483,16.1161,paise itne / *kam the,2.812,262,77.31
+484,16.1495,paise itne / *kam the,3.138,262,77.57
+485,16.1828,paise itne / *kam the,3.634,262,78.36
+486,16.2162,paise itne / *kam the,3.976,263,78.64
+487,16.2496,paise itne / *kam the,4.246,262,78.64
+488,16.2829,paise itne / *kam the,4.098,261,78.47
+489,16.3163,paise itne / *kam the,4.211,261,78.71
+490,16.3497,paise itne / *kam the,4.555,261,79.15
+491,16.383,paise itne / *kam the,5.865,261,80.52
+492,16.4164,paise itne / *kam the,5.86,372,81.29
+493,16.4498,paise itne / *kam the,5.708,636,82.03
+494,16.4831,paise itne / *kam the,4.697,703,82.28
+495,16.5165,paise itne / *kam the,5.283,733,82.15
+496,16.5499,paise itne / *kam the,5.03,736,81.32
+497,16.5832,paise itne / *kam the,4.096,734,80.32
+498,16.6166,paise itne / *kam the,3.73,737,79.12
+499,16.65,paise itne / *kam the,2.964,736,78.58
+500,16.6833,paise itne / *kam the,2.695,737,78.26
+501,16.7167,paise itne / *kam the,2.144,737,78.22
+502,16.7501,paise itne / *kam the,2.189,737,78.2
+503,16.7834,paise itne / *kam the,2.549,738,78.15
+504,16.8168,paise itne / *kam the,2.19,737,77.97
+505,16.8502,paise itne / *kam the,2.096,737,78.3
+506,16.8835,paise itne / *kam the,2.002,736,78.39
+507,16.9169,paise itne / *kam the,1.84,736,78.59
+508,16.9503,paise itne / *kam the,1.853,735,78.63
+509,16.9836,paise itne / *kam the,1.872,735,78.69
+510,17.017,paise itne / *kam the,2.179,736,78.54
+511,17.0504,paise itne / *kam the,1.703,736,78.78
+512,17.0837,paise itne / *kam the,1.56,737,78.64
+513,17.1171,paise itne / *kam the,1.411,736,78.73
+514,17.1505,paise itne / *kam the,5.205,738,79.91
+515,17.1838,paise itne / *kam the,2.679,740,80.63
+516,17.2172,paise itne / *kam the,2.823,738,80.5
+517,17.2506,paise itne / *kam the,3.076,739,80.37
+518,17.2839,paise itne / *kam the,2.207,739,79.85
+519,17.3173,paise itne / *kam the,2.051,739,79.63
+520,17.3507,paise itne / *kam the,1.686,738,79.56
+521,17.384,paise itne / *kam the,1.619,739,79.63
+522,17.4174,paise itne / *kam the,1.697,739,79.49
+523,17.4508,paise itne / *kam the,2.144,703,79.38
+524,17.4841,paise itne / *kam the,2.492,259,78.68
+525,17.5175,original graphics,52.259,77,91.03
+526,17.5509,original graphics,2.728,86,91.09
+527,17.5842,original graphics,0.47,86,91.16
+528,17.6176,original graphics,0.533,86,91.22
+529,17.651,original graphics,0.407,86,91.25
+530,17.6843,original graphics,0.524,86,91.53
+531,17.7177,original graphics,0.33,86,91.55
+532,17.7511,original graphics,0.306,86,91.47
+533,17.7844,original graphics,1.305,0,90.73
+534,17.8178,original graphics,0.565,26,90.99
+535,17.8512,original graphics,0.576,23,90.95
+536,17.8845,original graphics,0.449,23,90.83
+537,17.9179,original graphics,0.546,23,90.72
+538,17.9513,original graphics,0.652,23,90.85
+539,17.9846,original graphics,0.764,23,90.88
+540,18.018,original graphics,0.819,41,90.77
+541,18.0514,original graphics,0.727,44,90.68
+542,18.0847,original graphics,0.783,44,90.78
+543,18.1181,original graphics,0.743,44,90.68
+544,18.1515,original graphics,0.873,44,90.57
+545,18.1848,original graphics,1.096,44,90.75
+546,18.2182,original graphics,1.255,44,91.02
+547,18.2516,original graphics,1.047,117,91.02
+548,18.2849,original graphics,0.939,137,90.91
+549,18.3183,original graphics,0.778,137,90.78
+550,18.3517,original graphics,0.771,137,90.87
+551,18.385,original graphics,0.611,137,90.81
+552,18.4184,original graphics,0.72,137,90.64
+553,18.4518,original graphics,0.523,137,90.55
+554,18.4851,original graphics,0.678,137,90.65
+555,18.5185,original graphics,0.497,137,90.59
+556,18.5519,original graphics,0.473,137,90.48
+557,18.5852,original graphics,0.391,137,90.41
+558,18.6186,original graphics,0.435,137,90.55
+559,18.652,original graphics,0.41,137,90.56
+560,18.6853,original graphics,0.436,137,90.52
+561,18.7187,original graphics,1.736,0,89.45
+562,18.7521,original graphics,0.746,33,89.74
+563,18.7854,original graphics,0.57,31,89.79
+564,18.8188,original graphics,0.556,31,89.76
+565,18.8522,original graphics,0.53,31,89.76
+566,18.8855,original graphics,0.633,31,90.0
+567,18.9189,original graphics,0.727,31,90.05
+568,18.9523,original graphics,0.622,31,90.04
+569,18.9856,original graphics,0.982,31,90.39
+570,19.019,original graphics,1.099,97,90.83
+571,19.0524,original graphics,0.863,98,90.92
+572,19.0857,original graphics,0.638,98,90.91
+573,19.1191,original graphics,0.591,98,90.89
+574,19.1525,original graphics,0.665,98,91.15
+575,19.1858,original graphics,0.603,98,91.16
+576,19.2192,original graphics,0.559,98,91.1
+577,19.2526,original graphics,0.537,98,91.08
+578,19.2859,original graphics,0.563,98,91.3
+579,19.3193,original graphics,0.465,98,91.26
+580,19.3527,original graphics,0.471,98,91.18
+581,19.386,original graphics,1.401,0,90.74
+582,19.4194,original graphics,1.107,88,91.11
+583,19.4528,original graphics,0.609,79,91.12
+584,19.4861,original graphics,0.524,79,91.02
+585,19.5195,original graphics,0.479,79,90.91
+586,19.5529,original graphics,0.549,79,91.05
+587,19.5862,original graphics,0.486,79,90.99
+588,19.6196,original graphics,0.544,79,90.84
+589,19.653,original graphics,0.487,79,90.72
+590,19.6863,original graphics,0.467,79,90.63
+591,19.7197,original graphics,0.71,79,90.87
+592,19.7531,original graphics,0.826,98,90.72
+593,19.7864,original graphics,0.589,113,90.71
+594,19.8198,original graphics,9.428,124,88.45
+595,19.8532,Unko bachpan / se hi / *bowling ka,42.745,0,78.81
+596,19.8865,Unko bachpan / se hi / *bowling ka,1.801,78,79.38
+597,19.9199,Unko bachpan / se hi / *bowling ka,2.675,339,79.81
+598,19.9533,Unko bachpan / se hi / *bowling ka,2.012,354,79.99
+599,19.9866,Unko bachpan / se hi / *bowling ka,1.053,357,79.84
+600,20.02,Unko bachpan / se hi / *bowling ka,1.224,357,80.0
+601,20.0534,Unko bachpan / se hi / *bowling ka,1.003,356,80.06
+602,20.0867,Unko bachpan / se hi / *bowling ka,1.323,356,80.25
+603,20.1201,Unko bachpan / se hi / *bowling ka,1.305,357,80.1
+604,20.1535,Unko bachpan / se hi / *bowling ka,1.128,357,80.21
+605,20.1868,Unko bachpan / se hi / *bowling ka,42.001,591,85.16
+606,20.2202,Unko bachpan / se hi / *bowling ka,3.949,596,84.86
+607,20.2536,Unko bachpan / se hi / *bowling ka,3.966,587,84.24
+608,20.2869,Unko bachpan / se hi / *bowling ka,4.189,594,84.0
+609,20.3203,Unko bachpan / se hi / *bowling ka,3.911,584,83.78
+610,20.3537,Unko bachpan / se hi / *bowling ka,3.357,596,84.34
+611,20.387,Unko bachpan / se hi / *bowling ka,4.089,618,84.9
+612,20.4204,Unko bachpan / se hi / *bowling ka,3.884,635,85.38
+613,20.4538,Unko bachpan / se hi / *bowling ka,3.35,645,85.73
+614,20.4871,Unko bachpan / se hi / *bowling ka,3.263,663,86.08
+615,20.5205,Unko bachpan / se hi / *bowling ka,3.38,673,86.1
+616,20.5539,Unko bachpan / se hi / *bowling ka,3.658,678,86.77
+617,20.5872,Unko bachpan / se hi / *bowling ka,3.692,696,87.0
+618,20.6206,Unko bachpan / se hi / *bowling ka,3.943,787,87.34
+619,20.654,Unko bachpan / se hi / *bowling ka,3.205,795,87.4
+620,20.6873,Unko bachpan / se hi / *bowling ka,2.509,798,87.72
+621,20.7207,Unko bachpan / se hi / *bowling ka,2.179,792,87.71
+622,20.7541,Unko bachpan / se hi / *bowling ka,1.704,791,87.95
+623,20.7874,Unko bachpan / se hi / *bowling ka,1.593,784,87.82
+624,20.8208,Unko bachpan / se hi / *bowling ka,2.007,798,87.93
+625,20.8542,Unko bachpan / se hi / *bowling ka,2.361,803,87.85
+626,20.8875,Unko bachpan / se hi / *bowling ka,2.584,787,87.63
+627,20.9209,Unko bachpan / se hi / *bowling ka,2.85,770,87.05
+628,20.9543,Unko bachpan / se hi / *bowling ka,3.112,757,86.92
+629,20.9876,Unko bachpan / se hi / *bowling ka,3.22,731,86.28
+630,21.021,Unko bachpan / se hi / *bowling ka,3.568,714,85.97
+631,21.0544,Unko bachpan / se hi / *bowling ka,3.37,689,85.59
+632,21.0877,Unko bachpan / se hi / *bowling ka,4.102,684,86.41
+633,21.1211,Unko bachpan / se hi / *bowling ka,4.651,799,86.71
+634,21.1545,Unko bachpan / se hi / *bowling ka,4.815,1158,87.12
+635,21.1878,Unko bachpan / se hi / *bowling ka,4.512,1230,86.85
+636,21.2212,Unko bachpan / se hi / *bowling ka,3.581,1260,86.88
+637,21.2546,Unko bachpan / se hi / *bowling ka,2.922,1264,86.68
+638,21.2879,Unko bachpan / se hi / *bowling ka,2.851,1257,86.54
+639,21.3213,Unko bachpan / se hi / *bowling ka,2.66,1254,86.07
+640,21.3547,Unko bachpan / se hi / *bowling ka,2.561,1254,86.16
+641,21.388,Unko bachpan / se hi / *bowling ka,2.37,1251,85.88
+642,21.4214,Unko bachpan / se hi / *bowling ka,2.316,1251,85.69
+643,21.4548,Unko bachpan / se hi / *bowling ka,2.141,1251,85.42
+644,21.4881,Unko bachpan / se hi / *bowling ka,1.916,1252,85.49
+645,21.5215,Unko bachpan / se hi / *bowling ka,1.775,1248,85.17
+646,21.5549,Unko bachpan / se hi / *bowling ka,1.754,1254,85.15
+647,21.5882,Unko bachpan / se hi / *bowling ka,1.921,1248,84.8
+648,21.6216,Unko bachpan / se hi / *bowling ka,1.967,1244,84.8
+649,21.655,Unko bachpan / se hi / *bowling ka,1.981,1237,84.73
+650,21.6883,Unko bachpan / se hi / *bowling ka,2.012,1242,84.93
+651,21.7217,Unko bachpan / se hi / *bowling ka,2.891,1232,85.09
+652,21.7551,Unko bachpan / se hi / *bowling ka,3.469,1229,85.72
+653,21.7884,Unko bachpan / se hi / *bowling ka,3.097,1236,85.87
+654,21.8218,Unko bachpan / se hi / *bowling ka,2.107,1246,85.97
+655,21.8552,Unko bachpan / se hi / *bowling ka,3.008,1229,85.77
+656,21.8885,Unko bachpan / se hi / *bowling ka,3.638,1176,85.42
+657,21.9219,Unko bachpan / se hi / *bowling ka,4.552,643,84.3
+658,21.9553,bahut zyada shauk tha.,7.27,227,82.9
+659,21.9886,bahut zyada shauk tha.,4.383,417,82.94
+660,22.022,bahut zyada shauk tha.,4.001,470,83.37
+661,22.0554,bahut zyada shauk tha.,2.582,477,83.39
+662,22.0887,bahut zyada shauk tha.,2.27,483,83.48
+663,22.1221,bahut zyada shauk tha.,2.211,493,83.34
+664,22.1555,bahut zyada shauk tha.,3.023,490,83.81
+665,22.1888,bahut zyada shauk tha.,4.173,483,84.05
+666,22.2222,bahut zyada shauk tha.,4.956,509,84.33
+667,22.2556,bahut zyada shauk tha.,5.141,553,84.69
+668,22.2889,bahut zyada shauk tha.,5.124,576,85.32
+669,22.3223,bahut zyada shauk tha.,4.821,624,85.67
+670,22.3557,bahut zyada shauk tha.,4.894,673,86.55
+671,22.389,bahut zyada shauk tha.,5.08,709,87.08
+672,22.4224,bahut zyada shauk tha.,5.312,735,87.52
+673,22.4558,bahut zyada shauk tha.,4.665,756,87.54
+674,22.4891,bahut zyada shauk tha.,4.279,754,87.3
+675,22.5225,bahut zyada shauk tha.,3.98,739,86.8
+676,22.5559,bahut zyada shauk tha.,3.499,740,86.78
+677,22.5892,bahut zyada shauk tha.,3.081,742,86.53
+678,22.6226,bahut zyada shauk tha.,2.797,740,86.37
+679,22.656,bahut zyada shauk tha.,2.366,736,86.17
+680,22.6893,bahut zyada shauk tha.,2.079,731,86.26
+681,22.7227,bahut zyada shauk tha.,1.87,728,86.08
+682,22.7561,bahut zyada shauk tha.,1.937,729,86.12
+683,22.7894,bahut zyada shauk tha.,1.777,722,85.95
+684,22.8228,bahut zyada shauk tha.,1.625,719,86.06
+685,22.8562,bahut zyada shauk tha.,1.357,718,86.07
+686,22.8895,bahut zyada shauk tha.,1.109,726,86.11
+687,22.9229,bahut zyada shauk tha.,1.388,715,85.86
+688,22.9563,bahut zyada shauk tha.,8.011,768,87.57
+689,22.9896,bahut zyada shauk tha.,4.241,792,87.5
+690,23.023,bahut zyada shauk tha.,4.439,682,87.41
+691,23.0564,Isiliye woh ghar par hi,4.649,531,87.31
+692,23.0897,Isiliye woh ghar par hi,4.706,723,87.82
+693,23.1231,Isiliye woh ghar par hi,4.914,784,87.81
+694,23.1565,Isiliye woh ghar par hi,3.805,770,87.72
+695,23.1898,Isiliye woh ghar par hi,4.485,741,87.3
+696,23.2232,Isiliye woh ghar par hi,5.537,728,86.95
+697,23.2566,Isiliye woh ghar par hi,5.981,707,86.12
+698,23.2899,Isiliye woh ghar par hi,5.702,700,85.44
+699,23.3233,Isiliye woh ghar par hi,5.093,685,84.54
+700,23.3567,Isiliye woh ghar par hi,4.502,676,84.37
+701,23.39,Isiliye woh ghar par hi,3.916,669,84.01
+702,23.4234,Isiliye woh ghar par hi,3.258,646,83.87
+703,23.4568,Isiliye woh ghar par hi,2.83,643,83.64
+704,23.4901,Isiliye woh ghar par hi,3.085,644,83.81
+705,23.5235,Isiliye woh ghar par hi,2.936,623,83.74
+706,23.5569,Isiliye woh ghar par hi,2.578,636,84.04
+707,23.5902,Isiliye woh ghar par hi,2.088,629,84.0
+708,23.6236,Isiliye woh ghar par hi,1.894,641,84.32
+709,23.657,Isiliye woh ghar par hi,2.113,654,84.52
+710,23.6903,Isiliye woh ghar par hi,2.456,670,84.77
+711,23.7237,Isiliye woh ghar par hi,2.053,677,84.56
+712,23.7571,Isiliye woh ghar par hi,1.823,687,84.91
+713,23.7904,Isiliye woh ghar par hi,1.803,693,84.78
+714,23.8238,Isiliye woh ghar par hi,1.821,697,84.86
+715,23.8572,Isiliye woh ghar par hi,1.982,697,84.68
+716,23.8905,Isiliye woh ghar par hi,2.261,701,84.86
+717,23.9239,Isiliye woh ghar par hi,1.994,706,84.73
+718,23.9573,Isiliye woh ghar par hi,2.298,715,84.84
+719,23.9906,Isiliye woh ghar par hi,2.937,715,84.41
+720,24.024,Isiliye woh ghar par hi,3.237,736,84.33
+721,24.0574,Isiliye woh ghar par hi,3.235,735,84.19
+722,24.0907,Isiliye woh ghar par hi,3.071,735,83.97
+723,24.1241,Isiliye woh ghar par hi,3.109,719,83.67
+724,24.1575,Isiliye woh ghar par hi,3.088,741,83.96
+725,24.1908,Isiliye woh ghar par hi,3.151,745,84.09
+726,24.2242,Isiliye woh ghar par hi,3.328,737,84.52
+727,24.2576,Isiliye woh ghar par hi,3.377,732,84.66
+728,24.2909,Isiliye woh ghar par hi,3.063,753,84.97
+729,24.3243,Isiliye woh ghar par hi,2.324,749,84.94
+730,24.3577,Isiliye woh ghar par hi,2.643,738,84.95
+731,24.391,Isiliye woh ghar par hi,3.032,626,84.32
+732,24.4244,*practice / karte rehte the.,4.55,507,84.0
+733,24.4578,*practice / karte rehte the.,3.671,649,83.82
+734,24.4911,*practice / karte rehte the.,3.834,850,83.78
+735,24.5245,*practice / karte rehte the.,3.97,841,83.42
+736,24.5579,*practice / karte rehte the.,4.123,838,83.38
+737,24.5912,*practice / karte rehte the.,3.537,775,82.87
+738,24.6246,*practice / karte rehte the.,3.536,685,82.44
+739,24.658,*practice / karte rehte the.,3.448,629,82.14
+740,24.6913,*practice / karte rehte the.,3.079,647,82.11
+741,24.7247,*practice / karte rehte the.,2.615,700,82.15
+742,24.7581,*practice / karte rehte the.,2.586,720,82.4
+743,24.7914,*practice / karte rehte the.,2.698,703,82.46
+744,24.8248,*practice / karte rehte the.,2.891,685,82.74
+745,24.8582,*practice / karte rehte the.,2.621,657,82.69
+746,24.8915,*practice / karte rehte the.,2.396,641,82.72
+747,24.9249,*practice / karte rehte the.,2.956,660,82.51
+748,24.9583,*practice / karte rehte the.,2.481,672,82.69
+749,24.9916,*practice / karte rehte the.,2.639,657,82.64
+750,25.025,*practice / karte rehte the.,3.019,652,82.75
+751,25.0584,*practice / karte rehte the.,3.043,818,83.08
+752,25.0917,*practice / karte rehte the.,3.52,1047,83.64
+753,25.1251,*practice / karte rehte the.,2.347,1055,83.5
+754,25.1585,*practice / karte rehte the.,1.986,1076,83.7
+755,25.1918,*practice / karte rehte the.,1.901,1084,83.51
+756,25.2252,*practice / karte rehte the.,1.726,1089,83.62
+757,25.2586,*practice / karte rehte the.,1.578,1084,83.56
+758,25.2919,*practice / karte rehte the.,1.47,1096,83.59
+759,25.3253,*practice / karte rehte the.,1.507,1100,83.3
+760,25.3587,*practice / karte rehte the.,1.635,1109,83.56
+761,25.392,*practice / karte rehte the.,1.45,1111,83.46
+762,25.4254,*practice / karte rehte the.,1.436,1107,83.5
+763,25.4588,*practice / karte rehte the.,1.465,1107,83.36
+764,25.4921,*practice / karte rehte the.,1.123,1113,83.58
+765,25.5255,*practice / karte rehte the.,0.95,1105,83.47
+766,25.5589,*practice / karte rehte the.,0.951,1110,83.66
+767,25.5922,*practice / karte rehte the.,0.828,1100,83.44
+768,25.6256,*practice / karte rehte the.,0.762,1116,83.58
+769,25.659,*practice / karte rehte the.,0.652,1112,83.55
+770,25.6923,*practice / karte rehte the.,0.53,1116,83.57
+771,25.7257,*practice / karte rehte the.,0.641,1113,83.35
+772,25.7591,*practice / karte rehte the.,1.335,1117,83.67
+773,25.7924,*practice / karte rehte the.,2.287,1124,83.56
+774,25.8258,*practice / karte rehte the.,3.554,1067,83.38
+775,25.8592,*practice / karte rehte the.,4.955,761,82.75
+776,25.8925,Lekin unki maa,7.668,253,82.53
+777,25.9259,Lekin unki maa,6.182,415,82.95
+778,25.9593,Lekin unki maa,6.324,481,83.19
+779,25.9926,Lekin unki maa,45.382,197,77.0
+780,26.026,Lekin unki maa,3.931,196,76.95
+781,26.0594,Lekin unki maa,3.247,198,77.89
+782,26.0927,Lekin unki maa,3.834,198,79.72
+783,26.1261,Lekin unki maa,4.552,194,81.16
+784,26.1595,Lekin unki maa,5.602,196,83.45
+785,26.1928,Lekin unki maa,4.827,198,83.85
+786,26.2262,Lekin unki maa,4.778,201,84.18
+787,26.2596,Lekin unki maa,4.169,203,84.48
+788,26.2929,Lekin unki maa,3.364,202,84.55
+789,26.3263,Lekin unki maa,3.068,202,84.26
+790,26.3597,Lekin unki maa,2.941,202,84.38
+791,26.393,Lekin unki maa,3.227,202,84.25
+792,26.4264,Lekin unki maa,3.202,203,84.31
+793,26.4598,Lekin unki maa,3.018,202,84.42
+794,26.4931,Lekin unki maa,2.827,202,84.51
+795,26.5265,Lekin unki maa,2.935,201,84.51
+796,26.5599,Lekin unki maa,2.912,204,84.96
+797,26.5932,Lekin unki maa,2.722,178,84.95
+798,26.6266,Lekin unki maa,3.026,40,84.79
+799,26.66,jab subah,3.798,0,84.68
+800,26.6933,jab subah,3.552,91,85.32
+801,26.7267,jab subah,2.839,131,85.64
+802,26.7601,jab subah,3.17,130,86.09
+803,26.7934,jab subah,2.826,130,86.17
+804,26.8268,jab subah,2.965,130,86.37
+805,26.8602,jab subah,3.278,130,86.9
+806,26.8935,jab subah,3.534,131,87.15
+807,26.9269,jab subah,3.665,130,86.88
+808,26.9603,jab subah,3.205,131,87.09
+809,26.9936,jab subah,3.648,131,86.69
+810,27.027,jab subah,3.68,131,86.04
+811,27.0604,jab subah,3.228,131,85.75
+812,27.0937,jab subah,3.459,130,85.78
+813,27.1271,jab subah,3.822,132,85.8
+814,27.1605,jab subah,4.052,134,86.07
+815,27.1938,jab subah,3.696,136,86.16
+816,27.2272,jab subah,3.694,136,85.46
+817,27.2606,jab subah,3.657,124,84.66
+818,27.2939,jab subah,3.449,32,83.91
+819,27.3273,"kaam karke aati thi,",4.365,0,83.07
+820,27.3607,"kaam karke aati thi,",4.242,186,83.26
+821,27.394,"kaam karke aati thi,",3.366,237,83.52
+822,27.4274,"kaam karke aati thi,",2.435,233,83.48
+823,27.4608,"kaam karke aati thi,",2.896,233,83.23
+824,27.4941,"kaam karke aati thi,",2.601,233,83.11
+825,27.5275,"kaam karke aati thi,",2.011,233,82.66
+826,27.5609,"kaam karke aati thi,",1.982,233,82.57
+827,27.5942,"kaam karke aati thi,",2.672,233,82.2
+828,27.6276,"kaam karke aati thi,",2.76,233,81.93
+829,27.661,"kaam karke aati thi,",2.428,233,81.64
+830,27.6943,"kaam karke aati thi,",2.462,233,81.35
+831,27.7277,"kaam karke aati thi,",2.669,233,80.67
+832,27.7611,"kaam karke aati thi,",2.452,233,80.49
+833,27.7944,"kaam karke aati thi,",2.151,233,80.38
+834,27.8278,"kaam karke aati thi,",3.44,233,80.33
+835,27.8612,"kaam karke aati thi,",3.093,233,80.17
+836,27.8945,"kaam karke aati thi,",2.568,233,80.02
+837,27.9279,"kaam karke aati thi,",3.279,233,79.35
+838,27.9613,"kaam karke aati thi,",3.616,233,78.69
+839,27.9946,"kaam karke aati thi,",3.134,233,78.01
+840,28.028,"kaam karke aati thi,",3.027,233,77.79
+841,28.0614,"kaam karke aati thi,",3.249,233,77.66
+842,28.0947,"kaam karke aati thi,",3.801,233,77.57
+843,28.1281,"kaam karke aati thi,",4.082,223,77.11
+844,28.1615,"kaam karke aati thi,",4.077,64,76.81
+845,28.1948,toh dopahar ko,4.459,0,76.37
+846,28.2282,toh dopahar ko,4.267,135,76.7
+847,28.2616,toh dopahar ko,3.823,204,76.92
+848,28.2949,toh dopahar ko,2.604,204,76.99
+849,28.3283,toh dopahar ko,2.099,204,76.82
+850,28.3617,toh dopahar ko,6.035,204,77.09
+851,28.395,toh dopahar ko,2.023,204,77.21
+852,28.4284,toh dopahar ko,2.205,204,77.58
+853,28.4618,toh dopahar ko,2.529,204,77.62
+854,28.4951,toh dopahar ko,2.593,204,77.39
+855,28.5285,toh dopahar ko,2.649,204,76.92
+856,28.5619,toh dopahar ko,2.083,203,76.81
+857,28.5952,toh dopahar ko,2.361,203,76.66
+858,28.6286,toh dopahar ko,2.331,203,76.73
+859,28.662,toh dopahar ko,2.042,204,76.75
+860,28.6953,toh dopahar ko,1.327,204,76.9
+861,28.7287,toh dopahar ko,1.336,204,76.83
+862,28.7621,toh dopahar ko,1.523,205,77.03
+863,28.7954,toh dopahar ko,1.465,204,77.05
+864,28.8288,toh dopahar ko,1.571,205,77.45
+865,28.8622,toh dopahar ko,1.887,205,77.74
+866,28.8955,toh dopahar ko,2.134,204,78.11
+867,28.9289,toh dopahar ko,2.131,204,78.15
+868,28.9623,toh dopahar ko,2.557,204,78.64
+869,28.9956,toh dopahar ko,3.046,181,78.49
+870,29.029,toh dopahar ko,3.625,38,78.14
+871,29.0624,thodi si,4.113,0,77.62
+872,29.0957,thodi si,3.779,68,77.89
+873,29.1291,thodi si,3.494,91,77.87
+874,29.1625,thodi si,3.067,89,78.11
+875,29.1958,thodi si,3.624,89,78.42
+876,29.2292,thodi si,4.781,90,79.1
+877,29.2626,thodi si,5.514,90,79.61
+878,29.2959,thodi si,5.216,90,79.86
+879,29.3293,thodi si,3.387,91,79.88
+880,29.3627,thodi si,4.24,91,80.6
+881,29.396,thodi si,4.79,91,80.82
+882,29.4294,thodi si,4.994,91,80.72
+883,29.4628,thodi si,4.604,92,80.33
+884,29.4961,thodi si,4.424,90,80.23
+885,29.5295,thodi si,3.613,35,79.94
+886,29.5629,*neend / lag jaati thi.,3.787,0,80.4
+887,29.5962,*neend / lag jaati thi.,2.698,100,80.58
+888,29.6296,*neend / lag jaati thi.,2.967,322,81.06
+889,29.663,*neend / lag jaati thi.,3.479,358,81.19
+890,29.6963,*neend / lag jaati thi.,3.814,387,81.47
+891,29.7297,*neend / lag jaati thi.,3.524,394,81.47
+892,29.7631,*neend / lag jaati thi.,3.931,386,81.89
+893,29.7964,*neend / lag jaati thi.,3.079,386,81.95
+894,29.8298,*neend / lag jaati thi.,3.648,386,81.89
+895,29.8632,*neend / lag jaati thi.,4.349,383,81.75
+896,29.8965,*neend / lag jaati thi.,2.394,384,81.58
+897,29.9299,*neend / lag jaati thi.,3.508,383,82.09
+898,29.9633,*neend / lag jaati thi.,4.775,501,82.5
+899,29.9966,*neend / lag jaati thi.,4.643,684,82.5
+900,30.03,*neend / lag jaati thi.,3.236,698,82.08
+901,30.0634,*neend / lag jaati thi.,2.704,702,81.56
+902,30.0967,*neend / lag jaati thi.,3.578,703,80.95
+903,30.1301,*neend / lag jaati thi.,3.541,701,80.17
+904,30.1635,*neend / lag jaati thi.,3.134,700,79.94
+905,30.1968,*neend / lag jaati thi.,2.701,699,79.46
+906,30.2302,*neend / lag jaati thi.,2.432,699,79.13
+907,30.2636,*neend / lag jaati thi.,2.147,699,78.74
+908,30.2969,*neend / lag jaati thi.,2.013,698,78.62
+909,30.3303,*neend / lag jaati thi.,2.06,699,78.33
+910,30.3637,*neend / lag jaati thi.,2.225,698,78.34
+911,30.397,*neend / lag jaati thi.,2.237,698,77.95
+912,30.4304,*neend / lag jaati thi.,2.388,697,77.87
+913,30.4638,*neend / lag jaati thi.,2.292,698,77.77
+914,30.4971,*neend / lag jaati thi.,1.839,696,77.81
+915,30.5305,*neend / lag jaati thi.,1.69,696,77.53
+916,30.5639,*neend / lag jaati thi.,1.903,662,77.51
+917,30.5972,*neend / lag jaati thi.,2.091,242,76.65
+918,30.6306,Bumrah ko lagta tha,4.27,0,75.66
+919,30.664,Bumrah ko lagta tha,2.438,183,76.1
+920,30.6973,Bumrah ko lagta tha,12.052,269,76.46
+921,30.7307,Bumrah ko lagta tha,1.616,272,76.4
+922,30.7641,Bumrah ko lagta tha,1.934,273,76.46
+923,30.7974,Bumrah ko lagta tha,1.828,276,76.26
+924,30.8308,Bumrah ko lagta tha,1.507,273,76.47
+925,30.8642,Bumrah ko lagta tha,1.663,273,76.7
+926,30.8975,Bumrah ko lagta tha,1.8,273,77.01
+927,30.9309,Bumrah ko lagta tha,1.536,273,77.0
+928,30.9643,Bumrah ko lagta tha,1.315,273,77.4
+929,30.9976,Bumrah ko lagta tha,1.04,273,77.36
+930,31.031,Bumrah ko lagta tha,1.609,273,77.53
+931,31.0644,Bumrah ko lagta tha,1.577,273,77.61
+932,31.0977,Bumrah ko lagta tha,1.562,273,77.93
+933,31.1311,Bumrah ko lagta tha,1.22,273,77.83
+934,31.1645,Bumrah ko lagta tha,1.25,273,78.08
+935,31.1978,Bumrah ko lagta tha,1.234,273,77.98
+936,31.2312,Bumrah ko lagta tha,1.344,273,78.17
+937,31.2646,Bumrah ko lagta tha,1.375,273,78.18
+938,31.2979,Bumrah ko lagta tha,1.491,273,78.26
+939,31.3313,Bumrah ko lagta tha,1.676,273,77.97
+940,31.3647,Bumrah ko lagta tha,1.941,255,78.05
+941,31.398,Bumrah ko lagta tha,2.09,71,77.57
+942,31.4314,"ki yaar,",2.858,0,77.1
+943,31.4648,"ki yaar,",1.936,50,77.21
+944,31.4981,"ki yaar,",1.818,93,77.6
+945,31.5315,"ki yaar,",1.658,95,77.45
+946,31.5649,"ki yaar,",1.568,95,77.56
+947,31.5982,"ki yaar,",1.606,95,77.36
+948,31.6316,"ki yaar,",1.933,95,77.53
+949,31.665,"ki yaar,",2.083,95,77.71
+950,31.6983,"ki yaar,",2.101,94,78.06
+951,31.7317,"ki yaar,",1.987,94,78.03
+952,31.7651,"ki yaar,",1.962,94,78.47
+953,31.7984,"ki yaar,",1.941,94,78.6
+954,31.8318,"ki yaar,",1.922,94,78.78
+955,31.8652,"ki yaar,",2.12,94,78.92
+956,31.8985,"ki yaar,",2.167,94,79.41
+957,31.9319,"ki yaar,",2.036,94,79.63
+958,31.9653,"ki yaar,",2.264,85,79.75
+959,31.9986,"ki yaar,",2.61,6,79.33
+960,32.032,main ball ki,3.661,1,79.33
+961,32.0654,main ball ki,3.676,94,79.48
+962,32.0987,main ball ki,3.514,140,79.69
+963,32.1321,main ball ki,3.751,140,79.33
+964,32.1655,main ball ki,3.744,140,79.38
+965,32.1988,main ball ki,3.711,140,79.0
+966,32.2322,main ball ki,3.654,140,78.92
+967,32.2656,main ball ki,3.333,140,78.87
+968,32.2989,main ball ki,3.128,141,79.11
+969,32.3323,main ball ki,2.62,141,78.92
+970,32.3657,main ball ki,2.712,141,78.87
+971,32.399,main ball ki,2.629,141,78.16
+972,32.4324,main ball ki,2.177,140,77.65
+973,32.4658,main ball ki,1.931,140,77.42
+974,32.4991,main ball ki,1.748,140,77.35
+975,32.5325,main ball ki,1.953,140,76.84
+976,32.5659,main ball ki,2.233,140,76.69
+977,32.5992,main ball ki,2.256,140,76.26
+978,32.6326,main ball ki,2.006,140,75.96
+979,32.666,main ball ki,1.702,140,75.63
+980,32.6993,main ball ki,1.741,135,75.51
+981,32.7327,main ball ki,1.912,30,74.95
+982,32.7661,practice karunga,2.541,0,74.98
+983,32.7994,practice karunga,2.826,153,75.01
+984,32.8328,practice karunga,2.385,230,75.26
+985,32.8662,practice karunga,1.67,231,75.09
+986,32.8995,practice karunga,1.627,231,75.0
+987,32.9329,practice karunga,1.742,232,74.6
+988,32.9663,practice karunga,1.702,230,74.76
+989,32.9996,practice karunga,1.702,230,74.49
+990,33.033,practice karunga,2.02,230,74.41
+991,33.0664,practice karunga,1.964,229,74.29
+992,33.0997,practice karunga,1.75,229,74.36
+993,33.1331,practice karunga,1.639,229,74.13
+994,33.1665,practice karunga,1.719,229,74.21
+995,33.1998,practice karunga,1.797,229,73.95
+996,33.2332,practice karunga,1.809,229,74.06
+997,33.2666,practice karunga,2.016,228,74.08
+998,33.2999,practice karunga,2.033,228,74.14
+999,33.3333,practice karunga,1.948,228,73.84
+1000,33.3667,practice karunga,2.1,213,73.85
+1001,33.4,practice karunga,2.054,68,73.42
+1002,33.4334,toh unki neend / *na toot jaaye.,3.036,0,73.16
+1003,33.4668,toh unki neend / *na toot jaaye.,2.567,64,73.54
+1004,33.5001,toh unki neend / *na toot jaaye.,3.302,272,74.21
+1005,33.5335,toh unki neend / *na toot jaaye.,2.49,303,74.25
+1006,33.5669,toh unki neend / *na toot jaaye.,1.709,313,74.44
+1007,33.6002,toh unki neend / *na toot jaaye.,1.779,311,74.45
+1008,33.6336,toh unki neend / *na toot jaaye.,1.881,311,74.72
+1009,33.667,toh unki neend / *na toot jaaye.,2.67,310,75.06
+1010,33.7003,toh unki neend / *na toot jaaye.,3.449,311,75.68
+1011,33.7337,toh unki neend / *na toot jaaye.,3.842,311,75.97
+1012,33.7671,toh unki neend / *na toot jaaye.,3.836,311,76.39
+1013,33.8004,toh unki neend / *na toot jaaye.,3.663,311,76.48
+1014,33.8338,toh unki neend / *na toot jaaye.,2.924,310,76.67
+1015,33.8672,toh unki neend / *na toot jaaye.,2.806,310,76.59
+1016,33.9005,toh unki neend / *na toot jaaye.,3.122,311,76.68
+1017,33.9339,toh unki neend / *na toot jaaye.,3.494,312,76.63
+1018,33.9673,toh unki neend / *na toot jaaye.,4.265,313,77.51
+1019,34.0006,toh unki neend / *na toot jaaye.,3.699,380,77.83
+1020,34.034,toh unki neend / *na toot jaaye.,4.75,698,78.64
+1021,34.0674,toh unki neend / *na toot jaaye.,4.493,793,78.72
+1022,34.1007,toh unki neend / *na toot jaaye.,3.828,851,78.78
+1023,34.1341,toh unki neend / *na toot jaaye.,1.723,843,78.59
+1024,34.1675,toh unki neend / *na toot jaaye.,1.972,846,78.8
+1025,34.2008,toh unki neend / *na toot jaaye.,2.177,847,78.67
+1026,34.2342,toh unki neend / *na toot jaaye.,2.295,849,78.78
+1027,34.2676,toh unki neend / *na toot jaaye.,2.23,847,78.78
+1028,34.3009,toh unki neend / *na toot jaaye.,0.285,848,78.8
+1029,34.3343,toh unki neend / *na toot jaaye.,3.746,844,78.79
+1030,34.3677,toh unki neend / *na toot jaaye.,1.94,845,79.03
+1031,34.401,toh unki neend / *na toot jaaye.,1.456,845,78.97
+1032,34.4344,toh unki neend / *na toot jaaye.,1.482,845,78.93
+1033,34.4678,toh unki neend / *na toot jaaye.,1.824,843,78.81
+1034,34.5011,toh unki neend / *na toot jaaye.,1.864,843,78.91
+1035,34.5345,toh unki neend / *na toot jaaye.,1.728,842,78.83
+1036,34.5679,toh unki neend / *na toot jaaye.,1.616,844,78.99
+1037,34.6012,toh unki neend / *na toot jaaye.,1.168,842,78.9
+1038,34.6346,toh unki neend / *na toot jaaye.,1.981,842,79.14
+1039,34.668,toh unki neend / *na toot jaaye.,2.104,841,79.23
+1040,34.7013,toh unki neend / *na toot jaaye.,2.102,845,79.33
+1041,34.7347,toh unki neend / *na toot jaaye.,2.051,842,79.2
+1042,34.7681,toh unki neend / *na toot jaaye.,2.419,807,79.22
+1043,34.8014,toh unki neend / *na toot jaaye.,3.141,306,78.39
+1044,34.8348,Isiliye woh,5.878,0,76.96
+1045,34.8682,Isiliye woh,3.177,91,77.15
+1046,34.9015,original graphics,40.549,52,71.26
+1047,34.9349,original graphics,7.281,52,70.57
+1048,34.9683,original graphics,10.403,54,70.15
+1049,35.0016,original graphics,20.794,89,68.82
+1050,35.035,original graphics,11.914,106,68.38
+1051,35.0684,original graphics,4.666,102,67.67
+1052,35.1017,original graphics,0.114,103,67.7
+1053,35.1351,original graphics,0.178,104,67.7
+1054,35.1685,original graphics,0.207,105,67.72
+1055,35.2018,original graphics,0.527,106,68.15
+1056,35.2352,original graphics,0.252,108,68.08
+1057,35.2686,original graphics,0.31,109,68.22
+1058,35.3019,original graphics,1.378,11,67.56
+1059,35.3353,original graphics,0.961,13,68.19
+1060,35.3687,original graphics,0.561,100,68.2
+1061,35.402,original graphics,0.451,112,68.41
+1062,35.4354,original graphics,0.649,123,68.02
+1063,35.4688,original graphics,0.67,122,68.53
+1064,35.5021,original graphics,0.38,121,68.44
+1065,35.5355,original graphics,0.403,118,68.63
+1066,35.5689,original graphics,0.621,118,68.23
+1067,35.6022,original graphics,0.694,118,68.74
+1068,35.6356,original graphics,0.422,117,68.62
+1069,35.669,original graphics,0.46,117,68.8
+1070,35.7023,original graphics,0.65,117,68.38
+1071,35.7357,original graphics,0.719,117,68.89
+1072,35.7691,original graphics,0.468,116,68.77
+1073,35.8024,original graphics,0.494,115,68.96
+1074,35.8358,original graphics,0.841,115,68.64
+1075,35.8692,original graphics,0.918,145,69.21
+1076,35.9025,original graphics,0.618,139,69.1
+1077,35.9359,original graphics,0.548,139,69.32
+1078,35.9693,original graphics,0.735,139,68.85
+1079,36.0026,original graphics,0.769,139,69.37
+1080,36.036,original graphics,0.548,139,69.23
+1081,36.0694,original graphics,0.562,139,69.42
+1082,36.1027,original graphics,0.732,139,68.97
+1083,36.1361,original graphics,2.003,0,69.03
+1084,36.1695,original graphics,1.012,76,69.01
+1085,36.2028,original graphics,0.8,69,69.26
+1086,36.2362,original graphics,0.776,68,68.8
+1087,36.2696,original graphics,0.829,69,69.34
+1088,36.3029,original graphics,0.606,69,69.19
+1089,36.3363,original graphics,0.617,69,69.41
+1090,36.3697,original graphics,0.818,69,68.96
+1091,36.403,original graphics,0.969,71,69.58
+1092,36.4364,original graphics,0.798,99,69.48
+1093,36.4698,original graphics,0.743,105,69.75
+1094,36.5031,original graphics,0.885,137,69.3
+1095,36.5365,original graphics,1.143,143,70.08
+1096,36.5699,original graphics,1.048,184,70.12
+1097,36.6032,original graphics,0.957,218,70.45
+1098,36.6366,original graphics,0.968,215,70.02
+1099,36.67,original graphics,0.905,215,70.62
+1100,36.7033,original graphics,0.764,215,70.53
+1101,36.7367,original graphics,0.885,226,70.9
+1102,36.7701,original graphics,1.104,264,70.5
+1103,36.8034,original graphics,0.94,262,71.09
+1104,36.8368,original graphics,0.642,262,70.94
+1105,36.8702,original graphics,0.663,262,71.17
+1106,36.9035,original graphics,2.609,62,69.41
+1107,36.9369,original graphics,0.992,56,70.03
+1108,36.9703,original graphics,0.827,34,70.0
+1109,37.0036,original graphics,0.823,26,70.31
+1110,37.037,original graphics,0.997,62,69.87
+1111,37.0704,original graphics,0.972,82,70.47
+1112,37.1037,original graphics,0.665,87,70.33
+1113,37.1371,original graphics,0.638,87,70.55
+1114,37.1705,original graphics,0.878,86,70.09
+1115,37.2038,original graphics,1.057,88,70.78
+1116,37.2372,original graphics,0.874,125,70.68
+1117,37.2706,original graphics,0.712,124,70.92
+1118,37.3039,original graphics,0.815,123,70.44
+1119,37.3373,original graphics,0.895,123,70.96
+1120,37.3707,original graphics,0.733,123,70.82
+1121,37.404,original graphics,0.825,123,71.01
+1122,37.4374,original graphics,1.239,123,70.66
+1123,37.4708,original graphics,1.352,150,71.25
+1124,37.5041,original graphics,1.078,158,71.14
+1125,37.5375,original graphics,1.03,153,71.34
+1126,37.5709,original graphics,1.188,153,70.87
+1127,37.6042,original graphics,1.177,153,71.38
+1128,37.6376,original graphics,0.952,153,71.24
+1129,37.671,original graphics,0.949,154,71.45
+1130,37.7043,original graphics,1.108,156,71.03
+1131,37.7377,original graphics,1.131,157,71.53
+1132,37.7711,original graphics,2.357,39,70.76
+1133,37.8044,original graphics,1.216,103,71.07
+1134,37.8378,original graphics,1.207,111,70.68
+1135,37.8712,original graphics,1.102,118,71.19
+1136,37.9045,original graphics,0.897,123,71.04
+1137,37.9379,original graphics,0.922,124,71.23
+1138,37.9713,original graphics,1.134,123,70.81
+1139,38.0046,original graphics,1.256,124,71.38
+1140,38.038,original graphics,1.159,142,71.37
+1141,38.0714,original graphics,1.116,170,71.58
+1142,38.1047,original graphics,1.192,166,71.16
+1143,38.1381,original graphics,1.082,167,71.66
+1144,38.1715,original graphics,0.528,166,71.56
+1145,38.2048,original graphics,1.057,167,71.99
+1146,38.2382,original graphics,1.387,232,71.7
+1147,38.2716,original graphics,1.188,231,72.19
+1148,38.3049,original graphics,0.715,235,72.08
+1149,38.3383,original graphics,0.708,230,72.24
+1150,38.3717,original graphics,0.878,231,71.85
+1151,38.405,original graphics,0.555,233,71.83
+1152,38.4384,original graphics,0.594,231,71.85
+1153,38.4718,original graphics,0.689,231,71.98
+1154,38.5051,original graphics,0.704,267,72.07
+1155,38.5385,original graphics,0.542,270,72.1
+1156,38.5719,original graphics,0.444,272,72.1
+1157,38.6052,original graphics,0.336,273,72.07
+1158,38.6386,original graphics,8.979,265,72.69
+1159,38.672,original graphics,17.18,239,74.74
+1160,38.7053,original graphics,16.303,223,76.84
+1161,38.7387,Lekin unko kya pata tha,32.229,717,90.68
+1162,38.7721,Lekin unko kya pata tha,4.564,873,90.36
+1163,38.8054,Lekin unko kya pata tha,4.551,945,90.1
+1164,38.8388,Lekin unko kya pata tha,4.022,895,89.36
+1165,38.8722,Lekin unko kya pata tha,4.026,811,89.02
+1166,38.9055,Lekin unko kya pata tha,3.815,753,88.46
+1167,38.9389,Lekin unko kya pata tha,3.339,731,88.25
+1168,38.9723,Lekin unko kya pata tha,3.888,737,88.35
+1169,39.0056,Lekin unko kya pata tha,3.859,765,88.43
+1170,39.039,Lekin unko kya pata tha,3.399,788,88.29
+1171,39.0724,Lekin unko kya pata tha,3.543,800,88.69
+1172,39.1057,Lekin unko kya pata tha,3.7,803,88.35
+1173,39.1391,Lekin unko kya pata tha,3.786,798,88.1
+1174,39.1725,Lekin unko kya pata tha,4.039,789,87.92
+1175,39.2058,Lekin unko kya pata tha,4.156,809,88.0
+1176,39.2392,Lekin unko kya pata tha,3.822,863,87.74
+1177,39.2726,Lekin unko kya pata tha,2.632,897,88.04
+1178,39.3059,Lekin unko kya pata tha,3.194,898,88.49
+1179,39.3393,Lekin unko kya pata tha,4.625,880,88.89
+1180,39.3727,Lekin unko kya pata tha,4.913,898,89.17
+1181,39.406,Lekin unko kya pata tha,4.943,912,89.93
+1182,39.4394,Lekin unko kya pata tha,4.41,981,90.42
+1183,39.4728,Lekin unko kya pata tha,4.501,1034,91.09
+1184,39.5061,Lekin unko kya pata tha,4.749,1075,91.63
+1185,39.5395,Lekin unko kya pata tha,4.705,1115,92.66
+1186,39.5729,Lekin unko kya pata tha,4.884,1138,93.29
+1187,39.6062,Lekin unko kya pata tha,4.662,1143,93.5
+1188,39.6396,Lekin unko kya pata tha,4.22,1165,92.98
+1189,39.673,Lekin unko kya pata tha,3.85,1162,93.28
+1190,39.7063,Lekin unko kya pata tha,3.595,1182,93.28
+1191,39.7397,Lekin unko kya pata tha,3.896,1147,93.21
+1192,39.7731,Lekin unko kya pata tha,4.132,1144,93.07
+1193,39.8064,Lekin unko kya pata tha,3.623,1131,93.35
+1194,39.8398,Lekin unko kya pata tha,2.74,1110,93.34
+1195,39.8732,Lekin unko kya pata tha,1.964,1100,93.62
+1196,39.9065,Lekin unko kya pata tha,1.628,1085,93.5
+1197,39.9399,Lekin unko kya pata tha,1.479,1089,93.81
+1198,39.9733,Lekin unko kya pata tha,1.458,1085,93.9
+1199,40.0066,Lekin unko kya pata tha,1.46,1081,93.98
+1200,40.04,Lekin unko kya pata tha,1.927,1078,93.78
+1201,40.0734,Lekin unko kya pata tha,7.546,995,93.62
+1202,40.1067,ki woh sach mein toh,3.497,820,93.65
+1203,40.1401,ki woh sach mein toh,3.946,1031,94.23
+1204,40.1735,ki woh sach mein toh,3.854,1065,94.57
+1205,40.2068,ki woh sach mein toh,3.109,1048,94.8
+1206,40.2402,ki woh sach mein toh,3.115,1057,94.44
+1207,40.2736,ki woh sach mein toh,3.213,1054,94.28
+1208,40.3069,ki woh sach mein toh,2.993,1049,93.79
+1209,40.3403,ki woh sach mein toh,2.742,1054,93.5
+1210,40.3737,ki woh sach mein toh,2.532,1021,93.22
+1211,40.407,ki woh sach mein toh,2.697,1007,92.96
+1212,40.4404,ki woh sach mein toh,2.633,994,92.57
+1213,40.4738,ki woh sach mein toh,2.882,956,92.8
+1214,40.5071,ki woh sach mein toh,3.174,902,92.76
+1215,40.5405,ki woh sach mein toh,3.595,866,92.7
+1216,40.5739,ki woh sach mein toh,3.588,852,92.76
+1217,40.6072,ki woh sach mein toh,3.64,827,93.1
+1218,40.6406,ki woh sach mein toh,3.708,812,93.04
+1219,40.674,ki woh sach mein toh,3.372,830,93.26
+1220,40.7073,ki woh sach mein toh,2.942,817,93.03
+1221,40.7407,ki woh sach mein toh,2.706,810,93.19
+1222,40.7741,ki woh sach mein toh,2.327,816,93.13
+1223,40.8074,ki woh sach mein toh,2.242,817,93.14
+1224,40.8408,ki woh sach mein toh,2.726,804,92.74
+1225,40.8742,ki woh sach mein toh,2.829,833,92.87
+1226,40.9075,ki woh sach mein toh,2.699,823,92.71
+1227,40.9409,ki woh sach mein toh,3.065,835,92.62
+1228,40.9743,ki woh sach mein toh,3.919,819,92.18
+1229,41.0076,ki woh sach mein toh,4.788,679,91.84
+1230,41.041,*yorker / bowling ki / practice kar rahe hain.,6.646,527,91.77
+1231,41.0744,*yorker / bowling ki / practice kar rahe hain.,5.845,654,92.0
+1232,41.1077,*yorker / bowling ki / practice kar rahe hain.,5.783,879,91.92
+1233,41.1411,*yorker / bowling ki / practice kar rahe hain.,5.49,903,92.33
+1234,41.1745,*yorker / bowling ki / practice kar rahe hain.,6.171,923,92.84
+1235,41.2078,*yorker / bowling ki / practice kar rahe hain.,6.179,931,93.35
+1236,41.2412,*yorker / bowling ki / practice kar rahe hain.,6.147,928,93.42
+1237,41.2746,*yorker / bowling ki / practice kar rahe hain.,5.209,976,93.85
+1238,41.3079,*yorker / bowling ki / practice kar rahe hain.,4.038,955,93.82
+1239,41.3413,*yorker / bowling ki / practice kar rahe hain.,3.981,969,93.86
+1240,41.3747,*yorker / bowling ki / practice kar rahe hain.,3.89,977,93.67
+1241,41.408,*yorker / bowling ki / practice kar rahe hain.,3.479,965,93.59
+1242,41.4414,*yorker / bowling ki / practice kar rahe hain.,2.677,966,93.44
+1243,41.4748,*yorker / bowling ki / practice kar rahe hain.,2.643,970,93.92
+1244,41.5081,*yorker / bowling ki / practice kar rahe hain.,3.023,1072,94.07
+1245,41.5415,*yorker / bowling ki / practice kar rahe hain.,3.767,1245,94.49
+1246,41.5749,*yorker / bowling ki / practice kar rahe hain.,2.739,1250,94.41
+1247,41.6082,*yorker / bowling ki / practice kar rahe hain.,2.492,1250,94.44
+1248,41.6416,*yorker / bowling ki / practice kar rahe hain.,2.626,1244,94.09
+1249,41.675,*yorker / bowling ki / practice kar rahe hain.,2.772,1243,94.22
+1250,41.7083,*yorker / bowling ki / practice kar rahe hain.,2.75,1260,93.99
+1251,41.7417,*yorker / bowling ki / practice kar rahe hain.,2.394,1270,93.9
+1252,41.7751,*yorker / bowling ki / practice kar rahe hain.,3.274,1248,93.86
+1253,41.8084,*yorker / bowling ki / practice kar rahe hain.,3.861,1203,94.23
+1254,41.8418,*yorker / bowling ki / practice kar rahe hain.,4.029,1235,94.11
+1255,41.8752,*yorker / bowling ki / practice kar rahe hain.,3.036,1274,94.19
+1256,41.9085,*yorker / bowling ki / practice kar rahe hain.,3.424,1245,93.89
+1257,41.9419,*yorker / bowling ki / practice kar rahe hain.,3.968,1235,93.86
+1258,41.9753,*yorker / bowling ki / practice kar rahe hain.,3.795,1222,93.59
+1259,42.0086,*yorker / bowling ki / practice kar rahe hain.,4.244,1214,93.6
+1260,42.042,*yorker / bowling ki / practice kar rahe hain.,4.954,1263,93.3
+1261,42.0754,*yorker / bowling ki / practice kar rahe hain.,5.316,1411,93.62
+1262,42.1087,*yorker / bowling ki / practice kar rahe hain.,4.711,1386,93.17
+1263,42.1421,*yorker / bowling ki / practice kar rahe hain.,4.229,1375,92.77
+1264,42.1755,*yorker / bowling ki / practice kar rahe hain.,4.066,1343,92.15
+1265,42.2088,*yorker / bowling ki / practice kar rahe hain.,3.783,1342,91.87
+1266,42.2422,*yorker / bowling ki / practice kar rahe hain.,3.254,1329,91.34
+1267,42.2756,*yorker / bowling ki / practice kar rahe hain.,2.745,1325,91.23
+1268,42.3089,*yorker / bowling ki / practice kar rahe hain.,3.143,1311,90.94
+1269,42.3423,*yorker / bowling ki / practice kar rahe hain.,3.636,1273,91.07
+1270,42.3757,*yorker / bowling ki / practice kar rahe hain.,4.193,1245,91.26
+1271,42.409,*yorker / bowling ki / practice kar rahe hain.,4.966,1359,91.62
+1272,42.4424,*yorker / bowling ki / practice kar rahe hain.,5.385,1532,92.28
+1273,42.4758,*yorker / bowling ki / practice kar rahe hain.,4.923,1607,92.96
+1274,42.5091,*yorker / bowling ki / practice kar rahe hain.,4.495,1643,93.18
+1275,42.5425,*yorker / bowling ki / practice kar rahe hain.,4.084,1672,93.38
+1276,42.5759,*yorker / bowling ki / practice kar rahe hain.,3.702,1674,93.39
+1277,42.6092,*yorker / bowling ki / practice kar rahe hain.,3.34,1681,93.25
+1278,42.6426,*yorker / bowling ki / practice kar rahe hain.,2.651,1680,92.82
+1279,42.676,*yorker / bowling ki / practice kar rahe hain.,2.146,1687,92.74
+1280,42.7093,*yorker / bowling ki / practice kar rahe hain.,1.961,1687,92.52
+1281,42.7427,*yorker / bowling ki / practice kar rahe hain.,2.176,1698,92.63
+1282,42.7761,*yorker / bowling ki / practice kar rahe hain.,2.291,1703,92.82
+1283,42.8094,*yorker / bowling ki / practice kar rahe hain.,2.111,1707,93.0
+1284,42.8428,*yorker / bowling ki / practice kar rahe hain.,1.939,1719,92.83
+1285,42.8762,*yorker / bowling ki / practice kar rahe hain.,2.163,1719,93.17
+1286,42.9095,*yorker / bowling ki / practice kar rahe hain.,1.699,1702,93.14
+1287,42.9429,*yorker / bowling ki / practice kar rahe hain.,1.463,1708,93.23
+1288,42.9763,*yorker / bowling ki / practice kar rahe hain.,1.443,1701,93.16
+1289,43.0096,*yorker / bowling ki / practice kar rahe hain.,1.898,1640,92.95
+1290,43.043,*yorker / bowling ki / practice kar rahe hain.,3.055,1212,92.1
+1291,43.0764,Kyunki ismein,5.053,721,91.15
+1292,43.1097,Kyunki ismein,2.183,871,91.08
+1293,43.1431,Kyunki ismein,1.768,914,91.44
+1294,43.1765,Kyunki ismein,1.126,909,91.48
+1295,43.2098,Kyunki ismein,0.991,909,91.6
+1296,43.2432,Kyunki ismein,1.052,904,91.34
+1297,43.2766,Kyunki ismein,1.156,907,91.74
+1298,43.3099,Kyunki ismein,0.908,905,91.69
+1299,43.3433,Kyunki ismein,0.861,911,91.79
+1300,43.3767,Kyunki ismein,0.904,913,91.6
+1301,43.41,Kyunki ismein,1.038,914,91.75
+1302,43.4434,Kyunki ismein,19.5,862,94.39
+1303,43.4768,Kyunki ismein,3.794,841,94.1
+1304,43.5101,Kyunki ismein,3.655,823,93.4
+1305,43.5435,Kyunki ismein,3.683,813,92.91
+1306,43.5769,Kyunki ismein,3.576,760,92.37
+1307,43.6102,Kyunki ismein,3.637,729,91.89
+1308,43.6436,Kyunki ismein,3.835,649,91.16
+1309,43.677,original graphics,53.894,655,69.63
+1310,43.7103,original graphics,0.403,655,69.98
+1311,43.7437,original graphics,0.209,655,70.02
+1312,43.7771,original graphics,0.273,655,70.1
+1313,43.8104,original graphics,0.367,655,69.96
+1314,43.8438,original graphics,0.479,671,70.29
+1315,43.8772,original graphics,0.395,672,70.35
+1316,43.9105,original graphics,0.546,699,70.44
+1317,43.9439,original graphics,0.588,719,70.34
+1318,43.9773,original graphics,0.63,736,70.6
+1319,44.0106,original graphics,0.496,788,70.58
+1320,44.044,original graphics,0.576,798,70.55
+1321,44.0774,original graphics,0.66,795,70.4
+1322,44.1107,original graphics,2.122,610,70.03
+1323,44.1441,original graphics,0.823,623,70.08
+1324,44.1775,original graphics,0.829,594,70.1
+1325,44.2108,original graphics,0.848,572,70.04
+1326,44.2442,original graphics,0.856,578,70.36
+1327,44.2776,original graphics,0.742,576,70.39
+1328,44.3109,original graphics,0.806,584,70.42
+1329,44.3443,original graphics,0.947,570,70.39
+1330,44.3777,original graphics,1.186,592,70.76
+1331,44.411,original graphics,1.252,613,70.91
+1332,44.4444,original graphics,1.367,608,71.03
+1333,44.4778,original graphics,1.397,580,71.11
+1334,44.5111,original graphics,1.44,598,71.53
+1335,44.5445,original graphics,1.314,586,71.63
+1336,44.5779,original graphics,1.363,589,71.65
+1337,44.6112,original graphics,1.407,574,71.68
+1338,44.6446,original graphics,1.484,585,72.02
+1339,44.678,original graphics,1.492,584,72.16
+1340,44.7113,original graphics,2.333,564,72.34
+1341,44.7447,original graphics,1.918,590,72.44
+1342,44.7781,original graphics,1.678,601,72.81
+1343,44.8114,original graphics,1.06,602,72.85
+1344,44.8448,original graphics,1.183,595,72.85
+1345,44.8782,original graphics,1.129,587,72.8
+1346,44.9115,original graphics,1.121,591,73.14
+1347,44.9449,original graphics,0.905,576,73.13
+1348,44.9783,original graphics,0.823,574,73.17
+1349,45.0116,original graphics,0.803,562,73.15
+1350,45.045,original graphics,0.857,584,73.51
+1351,45.0784,original graphics,0.731,585,73.57
+1352,45.1117,original graphics,0.772,624,73.59
+1353,45.1451,original graphics,0.991,659,73.69
+1354,45.1785,original graphics,1.145,784,74.15
+1355,45.2118,original graphics,0.895,809,74.24
+1356,45.2452,original graphics,0.777,812,74.27
+1357,45.2786,original graphics,0.721,795,74.18
+1358,45.3119,original graphics,0.815,782,74.53
+1359,45.3453,original graphics,0.653,744,74.55
+1360,45.3787,original graphics,0.676,739,74.53
+1361,45.412,original graphics,0.69,725,74.45
+1362,45.4454,original graphics,0.732,737,74.79
+1363,45.4788,original graphics,0.579,736,74.78
+1364,45.5121,original graphics,0.628,737,74.79
+1365,45.5455,original graphics,0.638,726,74.69
+1366,45.5789,original graphics,0.633,735,74.97
+1367,45.6122,original graphics,1.682,610,74.5
+1368,45.6456,original graphics,0.677,621,74.55
+1369,45.679,original graphics,0.564,613,74.42
+1370,45.7123,original graphics,0.388,612,74.42
+1371,45.7457,original graphics,0.521,615,74.65
+1372,45.7791,original graphics,1.116,629,74.03
+1373,45.8124,Jab unka selection,51.885,770,91.94
+1374,45.8458,Jab unka selection,4.444,975,92.88
+1375,45.8792,Jab unka selection,3.722,1051,93.49
+1376,45.9125,Jab unka selection,1.662,1053,93.57
+1377,45.9459,Jab unka selection,2.404,1044,93.28
+1378,45.9793,Jab unka selection,2.322,1060,93.41
+1379,46.0126,Jab unka selection,2.724,1049,93.22
+1380,46.046,Jab unka selection,2.865,1059,93.23
+1381,46.0794,Jab unka selection,1.887,1067,93.07
+1382,46.1127,Jab unka selection,1.669,1058,93.23
+1383,46.1461,Jab unka selection,1.558,1046,93.08
+1384,46.1795,Jab unka selection,1.866,1052,93.21
+1385,46.2128,Jab unka selection,2.04,1054,92.94
+1386,46.2462,Jab unka selection,2.295,1055,93.01
+1387,46.2796,Jab unka selection,2.214,1050,92.92
+1388,46.3129,Jab unka selection,1.935,1056,92.91
+1389,46.3463,Jab unka selection,1.983,1047,92.57
+1390,46.3797,Jab unka selection,2.056,1057,92.88
+1391,46.413,Jab unka selection,1.992,1058,92.77
+1392,46.4464,Jab unka selection,2.054,1062,92.8
+1393,46.4798,Jab unka selection,2.153,1063,92.65
+1394,46.5131,Jab unka selection,2.184,1067,92.82
+1395,46.5465,Jab unka selection,2.174,1067,92.58
+1396,46.5799,Jab unka selection,2.196,1067,92.6
+1397,46.6132,Jab unka selection,43.649,239,81.17
+1398,46.6466,Jab unka selection,3.764,239,80.36
+1399,46.68,Jab unka selection,1.883,239,80.51
+1400,46.7133,Jab unka selection,1.833,239,80.62
+1401,46.7467,Jab unka selection,2.336,239,80.43
+1402,46.7801,Jab unka selection,3.042,239,80.68
+1403,46.8134,Jab unka selection,2.428,240,80.55
+1404,46.8468,Jab unka selection,2.15,239,80.34
+1405,46.8802,Jab unka selection,1.626,238,80.2
+1406,46.9135,Jab unka selection,1.714,237,80.28
+1407,46.9469,Jab unka selection,1.714,237,80.16
+1408,46.9803,Jab unka selection,1.369,237,80.3
+1409,47.0136,Jab unka selection,1.425,237,80.04
+1410,47.047,Jab unka selection,1.46,238,80.07
+1411,47.0804,Jab unka selection,1.469,240,80.08
+1412,47.1137,Jab unka selection,1.342,241,80.09
+1413,47.1471,Jab unka selection,1.312,241,79.84
+1414,47.1805,Jab unka selection,1.437,240,79.98
+1415,47.2138,Jab unka selection,1.711,242,79.93
+1416,47.2472,Jab unka selection,1.928,240,79.93
+1417,47.2806,Jab unka selection,1.334,240,79.82
+1418,47.3139,Jab unka selection,1.088,240,79.86
+1419,47.3473,Jab unka selection,1.127,239,79.72
+1420,47.3807,Jab unka selection,1.336,239,79.9
+1421,47.414,Jab unka selection,1.245,239,79.81
+1422,47.4474,Jab unka selection,1.802,226,79.67
+1423,47.4808,Jab unka selection,2.521,70,79.11
+1424,47.5141,"T20 / *World Cup / mein hua,",3.352,0,78.23
+1425,47.5475,"T20 / *World Cup / mein hua,",2.796,42,77.98
+1426,47.5809,"T20 / *World Cup / mein hua,",3.562,116,78.61
+1427,47.6142,"T20 / *World Cup / mein hua,",3.391,118,78.92
+1428,47.6476,"T20 / *World Cup / mein hua,",3.079,113,79.35
+1429,47.681,"T20 / *World Cup / mein hua,",3.229,112,79.63
+1430,47.7143,"T20 / *World Cup / mein hua,",3.098,112,79.95
+1431,47.7477,"T20 / *World Cup / mein hua,",3.078,112,79.81
+1432,47.7811,"T20 / *World Cup / mein hua,",3.146,112,79.83
+1433,47.8144,"T20 / *World Cup / mein hua,",4.218,112,80.64
+1434,47.8478,"T20 / *World Cup / mein hua,",4.04,240,81.26
+1435,47.8812,"T20 / *World Cup / mein hua,",4.255,649,81.73
+1436,47.9145,"T20 / *World Cup / mein hua,",4.749,758,82.09
+1437,47.9479,"T20 / *World Cup / mein hua,",5.082,790,82.01
+1438,47.9813,"T20 / *World Cup / mein hua,",4.413,795,81.85
+1439,48.0146,"T20 / *World Cup / mein hua,",3.278,790,81.5
+1440,48.048,"T20 / *World Cup / mein hua,",4.11,791,81.39
+1441,48.0814,"T20 / *World Cup / mein hua,",3.031,790,81.0
+1442,48.1147,"T20 / *World Cup / mein hua,",3.692,790,80.49
+1443,48.1481,"T20 / *World Cup / mein hua,",3.704,791,79.91
+1444,48.1815,"T20 / *World Cup / mein hua,",3.139,791,79.84
+1445,48.2148,"T20 / *World Cup / mein hua,",2.653,790,79.5
+1446,48.2482,"T20 / *World Cup / mein hua,",2.633,791,79.37
+1447,48.2816,"T20 / *World Cup / mein hua,",2.901,791,79.19
+1448,48.3149,"T20 / *World Cup / mein hua,",3.375,788,79.61
+1449,48.3483,"T20 / *World Cup / mein hua,",3.688,897,79.77
+1450,48.3817,"T20 / *World Cup / mein hua,",4.09,1025,80.46
+1451,48.415,"T20 / *World Cup / mein hua,",3.014,1038,80.56
+1452,48.4484,"T20 / *World Cup / mein hua,",2.508,1040,80.8
+1453,48.4818,"T20 / *World Cup / mein hua,",2.402,1043,80.87
+1454,48.5151,"T20 / *World Cup / mein hua,",2.279,1043,81.1
+1455,48.5485,"T20 / *World Cup / mein hua,",2.112,1040,81.01
+1456,48.5819,"T20 / *World Cup / mein hua,",2.014,1040,81.19
+1457,48.6152,"T20 / *World Cup / mein hua,",1.669,1040,81.08
+1458,48.6486,"T20 / *World Cup / mein hua,",1.212,1042,81.24
+1459,48.682,"T20 / *World Cup / mein hua,",0.789,1042,81.18
+1460,48.7153,"T20 / *World Cup / mein hua,",7.492,1048,85.78
+1461,48.7487,"T20 / *World Cup / mein hua,",2.706,1050,87.32
+1462,48.7821,"T20 / *World Cup / mein hua,",3.78,1014,89.18
+1463,48.8154,"T20 / *World Cup / mein hua,",5.143,591,90.21
+1464,48.8488,toh unhone,8.37,0,89.87
+1465,48.8822,toh unhone,4.241,105,90.59
+1466,48.9155,toh unhone,3.618,141,91.17
+1467,48.9489,toh unhone,3.439,140,91.02
+1468,48.9823,toh unhone,3.45,140,91.34
+1469,49.0156,toh unhone,3.297,141,91.3
+1470,49.049,toh unhone,3.696,141,91.66
+1471,49.0824,toh unhone,3.646,141,91.97
+1472,49.1157,toh unhone,2.947,141,92.25
+1473,49.1491,toh unhone,2.501,143,92.28
+1474,49.1825,toh unhone,2.606,142,92.96
+1475,49.2158,toh unhone,2.629,142,93.31
+1476,49.2492,toh unhone,2.706,142,93.82
+1477,49.2826,toh unhone,3.185,142,94.3
+1478,49.3159,toh unhone,4.254,128,92.96
+1479,49.3493,toh unhone,5.8,50,89.82
+1480,49.3827,saamne waali team ke,6.59,0,86.85
+1481,49.416,saamne waali team ke,5.805,201,85.29
+1482,49.4494,saamne waali team ke,5.822,269,84.86
+1483,49.4828,saamne waali team ke,5.158,267,83.54
+1484,49.5161,saamne waali team ke,4.952,269,81.62
+1485,49.5495,saamne waali team ke,4.22,268,80.74
+1486,49.5829,saamne waali team ke,3.64,265,80.76
+1487,49.6162,saamne waali team ke,4.291,267,81.2
+1488,49.6496,saamne waali team ke,4.291,267,82.47
+1489,49.683,saamne waali team ke,4.095,267,81.62
+1490,49.7163,saamne waali team ke,3.327,268,80.89
+1491,49.7497,saamne waali team ke,3.243,268,80.86
+1492,49.7831,saamne waali team ke,2.599,268,81.09
+1493,49.8164,saamne waali team ke,2.75,268,80.74
+1494,49.8498,saamne waali team ke,2.824,268,80.06
+1495,49.8832,saamne waali team ke,2.477,268,79.17
+1496,49.9165,saamne waali team ke,2.476,253,78.44
+1497,49.9499,saamne waali team ke,3.052,88,77.47
+1498,49.9833,original graphics,60.735,110,45.62
+1499,50.0166,original graphics,0.371,110,45.86
+1500,50.05,original graphics,0.42,160,45.99
+1501,50.0834,original graphics,0.17,157,46.06
+1502,50.1167,original graphics,0.008,157,46.06
+1503,50.1501,original graphics,0.007,157,46.06
+1504,50.1835,original graphics,0.015,157,46.05
+1505,50.2168,original graphics,0.012,157,46.06
+1506,50.2502,original graphics,0.007,157,46.06
+1507,50.2836,original graphics,0.007,157,46.06
+1508,50.3169,original graphics,0.08,157,46.11
+1509,50.3503,original graphics,0.184,164,46.24
+1510,50.3837,original graphics,0.154,184,46.26
+1511,50.417,original graphics,0.069,185,46.28
+1512,50.4504,original graphics,0.007,185,46.29
+1513,50.4838,original graphics,0.006,185,46.28
+1514,50.5171,original graphics,0.014,185,46.27
+1515,50.5505,original graphics,0.009,185,46.28
+1516,50.5839,original graphics,0.006,185,46.28
+1517,50.6172,original graphics,0.006,185,46.28
+1518,50.6506,original graphics,0.009,185,46.27
+1519,50.684,original graphics,0.005,185,46.27
+1520,50.7173,original graphics,0.009,185,46.28
+1521,50.7507,original graphics,0.167,185,46.42
+1522,50.7841,original graphics,0.454,185,46.81
+1523,50.8174,original graphics,2.34,3,45.33
+1524,50.8508,original graphics,0.374,119,45.53
+1525,50.8842,original graphics,0.233,135,45.61
+1526,50.9175,original graphics,0.117,139,45.68
+1527,50.9509,original graphics,0.058,140,45.7
+1528,50.9843,original graphics,0.009,140,45.7
+1529,51.0176,original graphics,0.016,140,45.69
+1530,51.051,original graphics,0.012,140,45.7
+1531,51.0844,original graphics,0.005,140,45.7
+1532,51.1177,original graphics,0.005,140,45.69
+1533,51.1511,original graphics,0.011,140,45.69
+1534,51.1845,original graphics,0.01,140,45.69
+1535,51.2178,original graphics,0.005,140,45.7
+1536,51.2512,original graphics,0.005,140,45.69
+1537,51.2846,original graphics,0.011,140,45.69
+1538,51.3179,original graphics,0.01,140,45.69
+1539,51.3513,original graphics,0.005,140,45.7
+1540,51.3847,original graphics,0.005,140,45.69
+1541,51.418,original graphics,0.009,140,45.69
+1542,51.4514,original graphics,0.009,140,45.69
+1543,51.4848,original graphics,0.005,140,45.69
+1544,51.5181,original graphics,0.005,140,45.69
+1545,51.5515,original graphics,0.011,140,45.69
+1546,51.5849,original graphics,0.371,140,46.0
+1547,51.6182,original graphics,0.765,140,46.57
+1548,51.6516,original graphics,0.726,297,46.98
+1549,51.685,original graphics,0.598,358,47.23
+1550,51.7183,original graphics,0.384,379,47.39
+1551,51.7517,original graphics,0.217,383,47.45
+1552,51.7851,original graphics,0.103,385,47.48
+1553,51.8184,original graphics,0.013,385,47.49
+1554,51.8518,original graphics,0.009,386,47.49
+1555,51.8852,original graphics,0.02,386,47.48
+1556,51.9185,original graphics,0.012,386,47.49
+1557,51.9519,original graphics,0.007,386,47.49
+1558,51.9853,original graphics,0.006,386,47.49
+1559,52.0186,original graphics,0.011,386,47.48
+1560,52.052,original graphics,0.01,386,47.49
+1561,52.0854,original graphics,0.006,386,47.49
+1562,52.1187,original graphics,0.006,386,47.49
+1563,52.1521,original graphics,0.011,386,47.48
+1564,52.1855,original graphics,0.012,386,47.49
+1565,52.2188,original graphics,0.007,386,47.49
+1566,52.2522,original graphics,0.006,386,47.49
+1567,52.2856,original graphics,0.01,386,47.48
+1568,52.3189,original graphics,0.009,386,47.49
+1569,52.3523,original graphics,0.006,386,47.49
+1570,52.3857,original graphics,0.006,386,47.49
+1571,52.419,original graphics,0.01,386,47.48
+1572,52.4524,original graphics,0.01,386,47.48
+1573,52.4858,original graphics,0.006,386,47.49
+1574,52.5191,original graphics,0.006,386,47.48
+1575,52.5525,original graphics,0.009,386,47.48
+1576,52.5859,original graphics,0.009,386,47.48
+1577,52.6192,original graphics,0.006,386,47.49
+1578,52.6526,original graphics,0.006,386,47.48
+1579,52.686,original graphics,0.01,386,47.48
+1580,52.7193,original graphics,0.011,386,47.49
+1581,52.7527,original graphics,0.006,386,47.49
+1582,52.7861,original graphics,0.006,386,47.49
+1583,52.8194,original graphics,0.01,386,47.48
+1584,52.8528,original graphics,0.006,386,47.48
+1585,52.8862,original graphics,0.077,387,47.53
+1586,52.9195,original graphics,0.356,387,47.82
+1587,52.9529,original graphics,0.34,387,48.04
+1588,52.9863,original graphics,0.291,412,48.17
+1589,53.0196,original graphics,0.614,499,48.6
+1590,53.053,original graphics,0.406,510,48.9
+1591,53.0864,original graphics,0.228,572,49.03
+1592,53.1197,original graphics,0.081,598,49.09
+1593,53.1531,original graphics,0.012,598,49.09
+1594,53.1865,original graphics,0.01,598,49.09
+1595,53.2198,original graphics,0.023,598,49.07
+1596,53.2532,original graphics,0.014,598,49.08
+1597,53.2866,original graphics,0.008,598,49.08
+1598,53.3199,original graphics,0.008,598,49.08
+1599,53.3533,original graphics,0.013,598,49.07
+1600,53.3867,original graphics,0.012,598,49.08
+1601,53.42,original graphics,0.007,598,49.08
+1602,53.4534,original graphics,0.007,598,49.08
+1603,53.4868,original graphics,0.012,598,49.07
+1604,53.5201,original graphics,0.01,598,49.08
+1605,53.5535,original graphics,0.007,598,49.08
+1606,53.5869,original graphics,0.007,598,49.08
+1607,53.6202,original graphics,0.01,598,49.07
+1608,53.6536,original graphics,0.009,598,49.08
+1609,53.687,original graphics,0.007,598,49.08
+1610,53.7203,original graphics,0.007,598,49.08
+1611,53.7537,original graphics,0.009,598,49.07
+1612,53.7871,original graphics,0.012,598,49.08
+1613,53.8204,original graphics,0.007,598,49.08
+1614,53.8538,original graphics,0.007,598,49.08
+1615,53.8872,original graphics,0.012,598,49.07
+1616,53.9205,original graphics,0.005,598,49.08
+1617,53.9539,original graphics,0.006,598,49.08
+1618,53.9873,original graphics,0.007,598,49.08
+1619,54.0206,original graphics,0.005,598,49.08
+1620,54.054,original graphics,0.004,598,49.08
+1621,54.0874,original graphics,0.007,598,49.08
+1622,54.1207,original graphics,0.005,598,49.08
+1623,54.1541,original graphics,0.004,598,49.07
+1624,54.1875,original graphics,1.337,581,49.7
+1625,54.2208,original graphics,17.31,358,58.31
+1626,54.2542,original graphics,23.559,79,70.19
+1627,54.2876,original graphics,20.183,74,80.49
+1628,54.3209,original graphics,7.539,79,83.39
+1629,54.3543,original graphics,4.773,79,83.72
+1630,54.3877,original graphics,5.372,79,84.42
+1631,54.421,original graphics,5.553,77,84.88
+1632,54.4544,"Sach mein,",44.076,391,81.84
+1633,54.4878,"Sach mein,",2.714,515,82.38
+1634,54.5211,"Sach mein,",2.298,558,82.55
+1635,54.5545,"Sach mein,",1.852,560,82.78
+1636,54.5879,"Sach mein,",1.887,560,82.82
+1637,54.6212,"Sach mein,",1.758,560,83.18
+1638,54.6546,"Sach mein,",1.681,560,83.18
+1639,54.688,"Sach mein,",1.778,569,83.52
+1640,54.7213,"Sach mein,",1.957,566,83.47
+1641,54.7547,"Sach mein,",2.185,561,83.82
+1642,54.7881,"Sach mein,",2.309,558,83.96
+1643,54.8214,"Sach mein,",2.591,568,84.24
+1644,54.8548,"Sach mein,",3.056,555,84.19
+1645,54.8882,"Sach mein,",3.733,558,84.7
+1646,54.9215,"Sach mein,",3.943,559,84.91
+1647,54.9549,"Sach mein,",3.911,554,85.26
+1648,54.9883,"Sach mein,",4.437,545,85.52
+1649,55.0216,"Sach mein,",4.911,491,85.74
+1650,55.055,"agar hum log / kisi ka / *achha sochte,",5.827,405,85.82
+1651,55.0884,"agar hum log / kisi ka / *achha sochte,",5.076,484,86.64
+1652,55.1217,"agar hum log / kisi ka / *achha sochte,",5.294,703,87.37
+1653,55.1551,"agar hum log / kisi ka / *achha sochte,",5.086,721,88.0
+1654,55.1885,"agar hum log / kisi ka / *achha sochte,",4.204,724,88.2
+1655,55.2218,"agar hum log / kisi ka / *achha sochte,",3.448,720,88.33
+1656,55.2552,"agar hum log / kisi ka / *achha sochte,",3.264,709,88.12
+1657,55.2886,"agar hum log / kisi ka / *achha sochte,",3.023,718,88.22
+1658,55.3219,"agar hum log / kisi ka / *achha sochte,",2.477,708,88.01
+1659,55.3553,"agar hum log / kisi ka / *achha sochte,",1.838,692,88.02
+1660,55.3887,"agar hum log / kisi ka / *achha sochte,",2.367,681,87.98
+1661,55.422,"agar hum log / kisi ka / *achha sochte,",2.055,690,88.15
+1662,55.4554,"agar hum log / kisi ka / *achha sochte,",3.263,690,87.82
+1663,55.4888,"agar hum log / kisi ka / *achha sochte,",3.529,693,87.72
+1664,55.5221,"agar hum log / kisi ka / *achha sochte,",4.163,685,87.12
+1665,55.5555,"agar hum log / kisi ka / *achha sochte,",4.925,684,86.79
+1666,55.5889,"agar hum log / kisi ka / *achha sochte,",5.031,738,86.17
+1667,55.6222,"agar hum log / kisi ka / *achha sochte,",5.033,835,85.64
+1668,55.6556,"agar hum log / kisi ka / *achha sochte,",4.105,827,84.51
+1669,55.689,"agar hum log / kisi ka / *achha sochte,",3.425,834,84.15
+1670,55.7223,"agar hum log / kisi ka / *achha sochte,",2.796,838,83.73
+1671,55.7557,"agar hum log / kisi ka / *achha sochte,",2.691,866,83.89
+1672,55.7891,"agar hum log / kisi ka / *achha sochte,",3.153,869,84.18
+1673,55.8224,"agar hum log / kisi ka / *achha sochte,",2.913,881,84.63
+1674,55.8558,"agar hum log / kisi ka / *achha sochte,",2.816,882,84.71
+1675,55.8892,"agar hum log / kisi ka / *achha sochte,",2.953,889,84.92
+1676,55.9225,"agar hum log / kisi ka / *achha sochte,",2.533,876,84.7
+1677,55.9559,"agar hum log / kisi ka / *achha sochte,",2.24,881,84.77
+1678,55.9893,"agar hum log / kisi ka / *achha sochte,",3.602,876,85.27
+1679,56.0226,"agar hum log / kisi ka / *achha sochte,",3.514,987,85.51
+1680,56.056,"agar hum log / kisi ka / *achha sochte,",4.027,1298,85.52
+1681,56.0894,"agar hum log / kisi ka / *achha sochte,",3.745,1356,85.71
+1682,56.1227,"agar hum log / kisi ka / *achha sochte,",3.127,1380,85.57
+1683,56.1561,"agar hum log / kisi ka / *achha sochte,",2.282,1364,85.61
+1684,56.1895,"agar hum log / kisi ka / *achha sochte,",2.294,1359,85.51
+1685,56.2228,"agar hum log / kisi ka / *achha sochte,",2.003,1354,85.72
+1686,56.2562,"agar hum log / kisi ka / *achha sochte,",1.994,1342,85.61
+1687,56.2896,"agar hum log / kisi ka / *achha sochte,",2.013,1343,85.79
+1688,56.3229,"agar hum log / kisi ka / *achha sochte,",2.089,1346,85.62
+1689,56.3563,"agar hum log / kisi ka / *achha sochte,",2.254,1343,85.75
+1690,56.3897,"agar hum log / kisi ka / *achha sochte,",2.234,1341,85.75
+1691,56.423,"agar hum log / kisi ka / *achha sochte,",2.26,1347,85.8
+1692,56.4564,"agar hum log / kisi ka / *achha sochte,",2.408,1335,85.53
+1693,56.4898,"agar hum log / kisi ka / *achha sochte,",2.299,1328,85.76
+1694,56.5231,"agar hum log / kisi ka / *achha sochte,",2.182,1323,85.61
+1695,56.5565,"agar hum log / kisi ka / *achha sochte,",2.032,1306,85.57
+1696,56.5899,"agar hum log / kisi ka / *achha sochte,",8.532,1283,85.88
+1697,56.6232,"agar hum log / kisi ka / *achha sochte,",1.147,1289,86.11
+1698,56.6566,"agar hum log / kisi ka / *achha sochte,",1.223,1291,86.03
+1699,56.69,"agar hum log / kisi ka / *achha sochte,",1.631,1281,86.24
+1700,56.7233,"agar hum log / kisi ka / *achha sochte,",1.698,1277,86.05
+1701,56.7567,"agar hum log / kisi ka / *achha sochte,",2.004,1281,86.21
+1702,56.7901,"agar hum log / kisi ka / *achha sochte,",2.34,1290,86.2
+1703,56.8234,"agar hum log / kisi ka / *achha sochte,",3.004,1297,86.15
+1704,56.8568,"agar hum log / kisi ka / *achha sochte,",3.994,1268,85.48
+1705,56.8902,"agar hum log / kisi ka / *achha sochte,",5.232,854,84.93
+1706,56.9235,toh hamara bhi / *achha hi / hota hai,7.689,352,83.47
+1707,56.9569,toh hamara bhi / *achha hi / hota hai,4.727,395,83.88
+1708,56.9903,toh hamara bhi / *achha hi / hota hai,5.293,606,84.22
+1709,57.0236,toh hamara bhi / *achha hi / hota hai,4.209,623,84.41
+1710,57.057,toh hamara bhi / *achha hi / hota hai,3.625,630,84.32
+1711,57.0904,toh hamara bhi / *achha hi / hota hai,3.305,634,84.55
+1712,57.1237,toh hamara bhi / *achha hi / hota hai,2.997,634,84.55
+1713,57.1571,toh hamara bhi / *achha hi / hota hai,3.103,626,84.79
+1714,57.1905,toh hamara bhi / *achha hi / hota hai,3.357,610,84.9
+1715,57.2238,toh hamara bhi / *achha hi / hota hai,3.508,601,85.03
+1716,57.2572,toh hamara bhi / *achha hi / hota hai,3.84,593,84.91
+1717,57.2906,toh hamara bhi / *achha hi / hota hai,4.015,579,85.21
+1718,57.3239,toh hamara bhi / *achha hi / hota hai,3.832,572,85.08
+1719,57.3573,toh hamara bhi / *achha hi / hota hai,4.48,586,84.95
+1720,57.3907,toh hamara bhi / *achha hi / hota hai,4.138,744,84.79
+1721,57.424,toh hamara bhi / *achha hi / hota hai,4.159,991,84.99
+1722,57.4574,toh hamara bhi / *achha hi / hota hai,4.167,1031,84.77
+1723,57.4908,toh hamara bhi / *achha hi / hota hai,3.648,1056,84.71
+1724,57.5241,toh hamara bhi / *achha hi / hota hai,3.094,1053,84.8
+1725,57.5575,toh hamara bhi / *achha hi / hota hai,3.924,1054,85.13
+1726,57.5909,toh hamara bhi / *achha hi / hota hai,3.354,1056,85.14
+1727,57.6242,toh hamara bhi / *achha hi / hota hai,2.497,1053,85.09
+1728,57.6576,toh hamara bhi / *achha hi / hota hai,3.053,1044,84.64
+1729,57.691,toh hamara bhi / *achha hi / hota hai,2.558,1046,84.58
+1730,57.7243,toh hamara bhi / *achha hi / hota hai,2.665,1057,84.7
+1731,57.7577,toh hamara bhi / *achha hi / hota hai,4.279,1087,85.35
+1732,57.7911,toh hamara bhi / *achha hi / hota hai,6.405,1113,86.11
+1733,57.8244,toh hamara bhi / *achha hi / hota hai,6.121,1249,85.96
+1734,57.8578,toh hamara bhi / *achha hi / hota hai,4.765,1344,85.33
+1735,57.8912,toh hamara bhi / *achha hi / hota hai,3.206,1336,85.05
+1736,57.9245,toh hamara bhi / *achha hi / hota hai,2.678,1330,84.71
+1737,57.9579,toh hamara bhi / *achha hi / hota hai,3.339,1340,84.63
+1738,57.9913,toh hamara bhi / *achha hi / hota hai,3.735,1342,84.42
+1739,58.0246,toh hamara bhi / *achha hi / hota hai,3.793,1334,84.21
+1740,58.058,toh hamara bhi / *achha hi / hota hai,3.636,1324,84.0
+1741,58.0914,toh hamara bhi / *achha hi / hota hai,3.364,1324,84.42
+1742,58.1247,toh hamara bhi / *achha hi / hota hai,3.07,1314,84.61
+1743,58.1581,toh hamara bhi / *achha hi / hota hai,3.068,1302,84.91
+1744,58.1915,toh hamara bhi / *achha hi / hota hai,3.506,1269,84.84
+1745,58.2248,toh hamara bhi / *achha hi / hota hai,4.701,937,84.37
+1746,58.2582,end mein jaakar.,6.734,391,83.67
+1747,58.2916,end mein jaakar.,3.901,557,84.0
+1748,58.3249,end mein jaakar.,3.578,616,83.95
+1749,58.3583,end mein jaakar.,2.464,605,84.08
+1750,58.3917,end mein jaakar.,2.935,600,84.23
+1751,58.425,end mein jaakar.,3.141,595,84.27
+1752,58.4584,end mein jaakar.,3.054,582,83.87
+1753,58.4918,end mein jaakar.,2.617,584,84.07
+1754,58.5251,end mein jaakar.,2.532,584,83.92
+1755,58.5585,end mein jaakar.,2.735,590,83.84
+1756,58.5919,end mein jaakar.,2.823,600,83.56
+1757,58.6252,end mein jaakar.,2.769,604,83.22
+1758,58.6586,end mein jaakar.,2.402,605,82.74
+1759,58.692,end mein jaakar.,2.318,602,82.71
+1760,58.7253,end mein jaakar.,2.057,578,82.53
+1761,58.7587,end mein jaakar.,5.276,566,83.53
+1762,58.7921,end mein jaakar.,0.73,557,83.58
+1763,58.8254,end mein jaakar.,0.857,557,83.74
+1764,58.8588,end mein jaakar.,0.896,544,83.54
+1765,58.8922,end mein jaakar.,1.282,542,83.79
+1766,58.9255,end mein jaakar.,1.643,416,83.53
+1767,58.9589,Thank you for watching.,2.52,323,83.6
+1768,58.9923,Thank you for watching.,2.744,489,83.82
+1769,59.0256,Thank you for watching.,2.503,579,84.25
+1770,59.059,Thank you for watching.,1.897,575,84.25
+1771,59.0924,Thank you for watching.,1.612,589,84.52
+1772,59.1257,Thank you for watching.,1.598,592,84.49
+1773,59.1591,Thank you for watching.,1.693,595,84.78
+1774,59.1925,Thank you for watching.,1.675,597,84.91
+1775,59.2258,Thank you for watching.,1.394,595,85.06
+1776,59.2592,Thank you for watching.,1.345,597,84.88
+1777,59.2926,Thank you for watching.,1.522,601,85.21
+1778,59.3259,Thank you for watching.,1.287,596,85.16
+1779,59.3593,Thank you for watching.,1.524,596,85.22
+1780,59.3927,Thank you for watching.,1.764,606,85.16
+1781,59.426,Thank you for watching.,1.817,597,85.27
+1782,59.4594,Thank you for watching.,1.475,595,85.22
+1783,59.4928,Thank you for watching.,1.518,612,85.35
+1784,59.5261,Thank you for watching.,1.745,605,85.2
+1785,59.5595,Thank you for watching.,1.769,608,85.26
+1786,59.5929,Thank you for watching.,1.661,611,85.21
+1787,59.6262,Thank you for watching.,1.535,614,85.18
+1788,59.6596,Thank you for watching.,1.52,602,84.95
+1789,59.693,Thank you for watching.,1.419,603,84.9

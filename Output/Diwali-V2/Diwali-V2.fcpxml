@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.8">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080x1920p30" frameDuration="1/30s" width="1080" height="1920" colorSpace="1-1-1 (Rec. 709)" />
+    <format id="r8" name="FFVideoFormatRateUndefined" />
+    <asset id="r2" name="Presenter.mp4" src="Output/Diwali-V2/Edit/Presenter.mp4" start="0s" duration="450/30s" format="r1" hasVideo="1" />
+    <asset id="r3" name="Ghat.mp4" src="Output/Diwali-V2/Edit/Ghat.mp4" start="0s" duration="59/30s" format="r1" hasVideo="1" />
+    <asset id="r4" name="BackType.mov" src="Output/Diwali-V2/Edit/BackType.mov" start="0s" duration="450/30s" format="r1" hasVideo="1" />
+    <asset id="r5" name="FrontType.mov" src="Output/Diwali-V2/Edit/FrontType.mov" start="0s" duration="450/30s" format="r1" hasVideo="1" />
+    <asset id="r6" name="Voice.wav" src="Output/Diwali-V2/Edit/Voice.wav" start="0s" duration="450/30s" format="r8" hasAudio="1" audioChannels="2" audioSources="1" audioRate="48000" />
+    <asset id="r7" name="Accents.wav" src="Output/Diwali-V2/Edit/Accents.wav" start="0s" duration="450/30s" format="r8" hasAudio="1" audioChannels="2" audioSources="1" audioRate="48000" />
+  </resources>
+  <library>
+    <event name="Personal Editor">
+      <project name="Diwali V2 - 15s">
+        <sequence format="r1" duration="15s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="Diwali kyun manate hain" offset="0/30s" start="0/30s" duration="38/30s" format="r1" ref="r2">
+              <asset-clip ref="r4" name="BackType.mov" offset="0/30s" start="0/30s" duration="38/30s" lane="2" format="r1" />
+              <asset-clip ref="r5" name="FrontType.mov" offset="0/30s" start="0/30s" duration="38/30s" lane="3" format="r1" />
+              <asset-clip ref="r6" name="Voice.wav" offset="0/30s" start="0/30s" duration="450/30s" lane="-1" audioRole="dialogue" />
+              <asset-clip ref="r7" name="Accents.wav" offset="0/30s" start="0/30s" duration="450/30s" lane="-2" audioRole="effects" />
+              <marker start="0/30s" duration="1/30s" value="Diwali kyun manate hain" />
+            </asset-clip>
+            <asset-clip name="Yeh toh aap sabko" offset="38/30s" start="38/30s" duration="59/30s" format="r1" ref="r2">
+              <asset-clip ref="r5" name="FrontType.mov" offset="38/30s" start="38/30s" duration="59/30s" lane="3" format="r1" />
+              <marker start="38/30s" duration="1/30s" value="Yeh toh aap sabko" />
+            </asset-clip>
+            <asset-clip name="14 saal" offset="97/30s" start="97/30s" duration="83/30s" format="r1" ref="r2">
+              <asset-clip ref="r4" name="BackType.mov" offset="97/30s" start="97/30s" duration="83/30s" lane="2" format="r1" />
+              <asset-clip ref="r5" name="FrontType.mov" offset="97/30s" start="97/30s" duration="83/30s" lane="3" format="r1" />
+              <marker start="97/30s" duration="1/30s" value="14 saal" />
+            </asset-clip>
+            <asset-clip name="Ayodhya" offset="180/30s" start="180/30s" duration="73/30s" format="r1" ref="r2">
+              <asset-clip ref="r4" name="BackType.mov" offset="180/30s" start="180/30s" duration="73/30s" lane="2" format="r1" />
+              <asset-clip ref="r5" name="FrontType.mov" offset="180/30s" start="180/30s" duration="73/30s" lane="3" format="r1" />
+              <marker start="180/30s" duration="1/30s" value="Ayodhya" />
+            </asset-clip>
+            <asset-clip name="Janta" offset="253/30s" start="253/30s" duration="46/30s" format="r1" ref="r2">
+              <asset-clip ref="r5" name="FrontType.mov" offset="253/30s" start="253/30s" duration="46/30s" lane="3" format="r1" />
+              <marker start="253/30s" duration="1/30s" value="Janta" />
+            </asset-clip>
+            <asset-clip name="Diya - ghat" offset="299/30s" start="299/30s" duration="59/30s" format="r1" ref="r2">
+              <asset-clip ref="r3" name="Ghat.mp4" offset="299/30s" start="0/30s" duration="59/30s" lane="1" format="r1" />
+              <asset-clip ref="r5" name="FrontType.mov" offset="299/30s" start="299/30s" duration="59/30s" lane="3" format="r1" />
+              <marker start="299/30s" duration="1/30s" value="Diya - ghat" />
+            </asset-clip>
+            <asset-clip name="Isiliye Diwali ko" offset="358/30s" start="358/30s" duration="35/30s" format="r1" ref="r2">
+              <asset-clip ref="r5" name="FrontType.mov" offset="358/30s" start="358/30s" duration="35/30s" lane="3" format="r1" />
+              <marker start="358/30s" duration="1/30s" value="Isiliye Diwali ko" />
+            </asset-clip>
+            <asset-clip name="Roshni ka tyohar" offset="393/30s" start="393/30s" duration="57/30s" format="r1" ref="r2">
+              <asset-clip ref="r4" name="BackType.mov" offset="393/30s" start="393/30s" duration="57/30s" lane="2" format="r1" />
+              <asset-clip ref="r5" name="FrontType.mov" offset="393/30s" start="393/30s" duration="57/30s" lane="3" format="r1" />
+              <marker start="393/30s" duration="1/30s" value="Roshni ka tyohar" />
+            </asset-clip>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>
